@@ -9,7 +9,9 @@ import { saveProfile } from '../lib/repo'
 import { downloadBackup, restoreBackup, type RestoreMode } from '../lib/backup'
 import { aiHealth, getAiConfig, setAiConfig } from '../lib/ai'
 import type { Level } from '../content/types'
-import { CaretRight, Target } from '@phosphor-icons/react'
+import { TRACKS } from '../content'
+import { CaretRight, SpeakerHigh, Target } from '@phosphor-icons/react'
+import { getRatePref, getVoicePref, rankedVoices, setRatePref, setVoicePref, speak, stop, ttsAvailable } from '../lib/tts'
 
 export default function Profile() {
   const p = useProfile()
@@ -35,11 +37,59 @@ export default function Profile() {
           <input type="checkbox" className="h-5 w-5 accent-brand-600" checked={p.sound ?? true} onChange={(e) => set({ sound: e.target.checked })} /></label>
         <Link to="/placement" className="btn-ghost">Retake the level test</Link>
       </Card>
+      <SpecialtyCard tracks={p.tracks ?? []} />
+      <VoiceCard />
       <BackupCard />
       <AiCard />
       <PrivacyCard />
       <p className="text-center text-xs text-ink-400">English Path · v{__APP_VERSION__} · all data stored on this device</p>
     </div>
+  )
+}
+
+/** Specialty courses: optional tracks for learners with a specific programme (off by default). */
+function SpecialtyCard({ tracks }: { tracks: string[] }) {
+  const toggle = (id: string, on: boolean) => void saveProfile({ tracks: on ? [...new Set([...tracks, id])] : tracks.filter((t) => t !== id) })
+  return (
+    <Card className="space-y-3">
+      <h2 className="font-bold">Specialty courses</h2>
+      <p className="text-sm text-ink-500">Extra English courses for a specific programme. Turn one on to see it as a new tab in Learn.</p>
+      {TRACKS.map((t) => (
+        <label key={t.id} className="flex items-center justify-between gap-3">
+          <span><span className="block font-medium">{t.title}</span><span className="text-sm text-ink-500">{t.description}</span></span>
+          <input type="checkbox" className="h-5 w-5 shrink-0 accent-brand-600" checked={tracks.includes(t.id)} onChange={(e) => toggle(t.id, e.target.checked)} />
+        </label>
+      ))}
+    </Card>
+  )
+}
+
+/** Choose the English voice and speed used for every audio in the app. */
+function VoiceCard() {
+  const [voices, setVoices] = useState<SpeechSynthesisVoice[]>(() => rankedVoices())
+  const [voice, setVoice] = useState(() => getVoicePref() ?? '')
+  const [rate, setRate] = useState(() => getRatePref())
+  useEffect(() => {
+    if (!ttsAvailable()) return
+    const update = () => setVoices(rankedVoices())
+    speechSynthesis.addEventListener?.('voiceschanged', update)
+    const t = setTimeout(update, 500)
+    return () => { speechSynthesis.removeEventListener?.('voiceschanged', update); clearTimeout(t) }
+  }, [])
+  if (!ttsAvailable()) return null
+  const test = () => { stop(); speak('Hello! This is the voice you will hear in your lessons. Is it clear enough?') }
+  return (
+    <Card className="space-y-3">
+      <h2 className="font-bold">Voice</h2>
+      <p className="text-sm text-ink-500">The best voice is chosen automatically. If the audio doesn't sound clear, try another voice. Voices with "Natural", "Online" or "Google" in their name usually sound best.</p>
+      {voices.length ? (
+        <select className="input" value={voice || voices[0]?.voiceURI} onChange={(e) => { setVoice(e.target.value); setVoicePref(e.target.value) }} aria-label="Voice">
+          {voices.map((v) => <option key={v.voiceURI} value={v.voiceURI}>{v.name} · {v.lang}{v.localService ? '' : ' · online'}</option>)}
+        </select>
+      ) : <p className="text-sm text-amber-700">No English voice found on this device. On Android, install "Speech Services by Google"; on Windows, add an English voice in Settings → Time & language → Speech.</p>}
+      <div><span className="label">Speed</span><div className="mt-1"><Seg label="Speed" value={rate} options={[[0.8, 'Slow'], [0.95, 'Normal'], [1.1, 'Fast']]} onChange={(v) => { setRate(v); setRatePref(v) }} /></div></div>
+      <button className="btn-ghost" onClick={test}><SpeakerHigh size={18} aria-hidden /> Test the voice</button>
+    </Card>
   )
 }
 

@@ -25,6 +25,8 @@ const SheetPage = lazy(() => import('./pages/Basics'))
 const Sprint = lazy(() => import('./pages/Sprint'))
 const UnitTest = lazy(() => import('./pages/UnitTest'))
 const Review = lazy(() => import('./pages/Review'))
+const TalkPage = lazy(() => import('./pages/Talk'))
+const TalkList = lazy(() => import('./pages/Talk').then((m) => ({ default: m.TalkList })))
 
 const Loading = () => <div className="flex h-40 items-center justify-center text-sm text-ink-400" role="status">Loading…</div>
 
@@ -61,6 +63,8 @@ export default function App() {
                 <Route path="practice/writing/:id" element={<WritingPage />} />
                 <Route path="practice/flashcards" element={<Flashcards />} />
                 <Route path="speaking" element={<Speaking />} />
+                <Route path="talk" element={<TalkList />} />
+                <Route path="talk/:id" element={<TalkPage />} />
                 <Route path="exams" element={<Exams />} />
                 <Route path="progress" element={<Progress />} />
                 <Route path="profile" element={<Profile />} />

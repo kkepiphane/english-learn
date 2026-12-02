@@ -1,10 +1,12 @@
-import type { BasicSheet, Exercise, Lesson, Level, ListeningItem, PlacementQuestion, ReadingText, Skill, Unit, WritingPrompt } from './types'
+import type { BasicSheet, Conversation, Exercise, Lesson, Level, ListeningItem, PlacementQuestion, ReadingText, Skill, Unit, WritingPrompt } from './types'
 import lessonsA1 from './data/lessons-a1.json'
 import lessonsA2 from './data/lessons-a2.json'
 import lessonsB1 from './data/lessons-b1.json'
 import lessonsB2 from './data/lessons-b2.json'
 import lessonsC1 from './data/lessons-c1.json'
+import lessonsBigData from './data/lessons-bigdata.json'
 import basics from './data/a1-basics.json'
+import conversations from './data/conversations.json'
 import units from './data/units.json'
 import reading from './data/reading.json'
 import listening from './data/listening.json'
@@ -16,10 +18,12 @@ import placement from './data/placement.json'
  * They are bundled and precached by the service worker, so every lesson works offline after first load.
  * To add a level (B2, C1): add lessons-b2.json + units in units.json, then import it here.
  */
-export const LESSONS = [...lessonsA1, ...lessonsA2, ...lessonsB1, ...lessonsB2, ...lessonsC1] as unknown as Lesson[]
+export const LESSONS = [...lessonsA1, ...lessonsA2, ...lessonsB1, ...lessonsB2, ...lessonsC1, ...lessonsBigData] as unknown as Lesson[]
 /** A1 basics: short review sheets and timed sprints (not a levelled path). */
 export const BASICS = basics as unknown as BasicSheet[]
 export const getSheet = (id: string) => BASICS.find((b) => b.id === id)
+export const CONVERSATIONS = conversations as unknown as Conversation[]
+export const getConversation = (id: string) => CONVERSATIONS.find((c) => c.id === id)
 export const UNITS = units as unknown as Unit[]
 export const READINGS = reading as unknown as ReadingText[]
 export const LISTENINGS = listening as unknown as ListeningItem[]
@@ -28,9 +32,18 @@ export const PLACEMENT = placement as unknown as PlacementQuestion[]
 
 const byId = new Map(LESSONS.map((l) => [l.id, l]))
 export const getLesson = (id: string) => byId.get(id)
-export const unitsFor = (level: Level) => UNITS.filter((u) => u.level === level).sort((a, b) => a.order - b.order)
-export const lessonsFor = (level: Level) => UNITS.filter((u) => u.level === level).flatMap((u) => u.lessonIds.map((id) => byId.get(id)!))
-export const availableLevels = (): Level[] => [...new Set(UNITS.map((u) => u.level))]
+// Level paths exclude specialty-track units.
+export const unitsFor = (level: Level) => UNITS.filter((u) => u.level === level && !u.track).sort((a, b) => a.order - b.order)
+export const lessonsFor = (level: Level) => unitsFor(level).flatMap((u) => u.lessonIds.map((id) => byId.get(id)!))
+export const availableLevels = (): Level[] => [...new Set(UNITS.filter((u) => !u.track).map((u) => u.level))]
+
+/** Specialty tracks the learner can switch on (e.g. for a Master's programme). */
+export const TRACKS = [
+  { id: 'bigdata', name: 'Big Data', title: 'Master Big Data', description: 'English for data science: datasets, statistics, machine learning, data teams, research papers and presentations.' },
+] as const
+export type TrackId = (typeof TRACKS)[number]['id']
+export const trackUnits = (track: string) => UNITS.filter((u) => u.track === track).sort((a, b) => a.order - b.order)
+export const trackLessons = (track: string) => trackUnits(track).flatMap((u) => u.lessonIds.map((id) => byId.get(id)!))
 
 /**
  * Level checkpoint = the only way to move up a level. It mixes the four tested areas

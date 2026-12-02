@@ -388,7 +388,7 @@
           "tentative"
         ],
         "answer": 0,
-        "explanation": "plausible."
+        "explanation": "Plausible = seeming likely to be true."
       },
       {
         "id": "c1he-q3",
@@ -776,7 +776,7 @@
           "breakdown"
         ],
         "answer": 0,
-        "explanation": "takeaway."
+        "explanation": "A takeaway is the key idea your audience should remember."
       },
       {
         "id": "c1ep-q5",
@@ -1099,7 +1099,7 @@
           "put forward"
         ],
         "answer": 0,
-        "explanation": "run out of."
+        "explanation": "run out of = have no more of something."
       }
     ],
     "quiz": [
@@ -1440,7 +1440,7 @@
           "that"
         ],
         "answer": 1,
-        "explanation": "I think so."
+        "explanation": "\"I think so\" replaces \"I think it is open\"."
       },
       {
         "id": "c1el-p2",
@@ -1468,7 +1468,7 @@
           "none"
         ],
         "answer": 1,
-        "explanation": "I hope not."
+        "explanation": "\"I hope not\" replaces \"I hope it won't be expensive\"."
       },
       {
         "id": "c1el-q2",
@@ -1651,7 +1651,7 @@
         "accepted": [
           "about"
         ],
-        "explanation": "be about to."
+        "explanation": "be about to = be on the point of doing something."
       },
       {
         "id": "c1fp-q4",
@@ -2391,7 +2391,7 @@
           "conclusion"
         ],
         "answer": 1,
-        "explanation": "assumption."
+        "explanation": "An assumption is something accepted as true without proof."
       },
       {
         "id": "c1cr-p2",
@@ -2581,7 +2581,7 @@
           "Understandably"
         ],
         "answer": 0,
-        "explanation": "Ironically."
+        "explanation": "Ironically marks a surprising contrast with what you expect."
       },
       {
         "id": "c1fr-q3",
@@ -2698,7 +2698,7 @@
           "an ultimatum"
         ],
         "answer": 0,
-        "explanation": "compromise."
+        "explanation": "In a compromise, each side gives something up."
       },
       {
         "id": "c1ng-p2",
@@ -2780,6 +2780,1186 @@
         "wrong": "make a compromission",
         "right": "make / reach a compromise",
         "why": "False friend."
+      }
+    ]
+  },
+  {
+    "id": "c1-g-passive-adv",
+    "unitId": "c1-u9",
+    "level": "C1",
+    "category": "grammar",
+    "skill": "grammar",
+    "version": 1,
+    "title": "Advanced passive forms",
+    "minutes": 14,
+    "objective": "Use passive infinitives, gerunds and 'get' passives naturally.",
+    "sections": [
+      {
+        "heading": "Passive infinitive and gerund",
+        "en": "to be + past participle · to have been + pp · being + pp. Common after verbs like expect, need, hate, avoid, deserve.",
+        "fr": "« Je déteste qu'on m'interrompe » = I hate being interrupted.",
+        "examples": [
+          "The report needs to be finished by Friday.",
+          "She hates being told what to do.",
+          "He is said to have been offered a job abroad."
+        ]
+      },
+      {
+        "heading": "get passive",
+        "en": "get + past participle: informal, often for unexpected or negative events.",
+        "examples": [
+          "He got promoted last month.",
+          "Our flight got cancelled.",
+          "Be careful not to get caught in the rain."
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "c1pa-v1",
+        "word": "deserve",
+        "ipa": "/dɪˈzɜːv/",
+        "pos": "verb",
+        "definition": "to have earned something",
+        "fr": "mériter",
+        "example": "She deserves to be promoted.",
+        "context": "Work"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c1pa-p1",
+        "type": "mcq",
+        "prompt": "I hate ___ interrupted.",
+        "options": [
+          "to interrupt",
+          "being",
+          "be"
+        ],
+        "answer": 1,
+        "explanation": "hate + being + past participle."
+      },
+      {
+        "id": "c1pa-p2",
+        "type": "mcq",
+        "prompt": "The files need ___ checked.",
+        "options": [
+          "to be",
+          "being to",
+          "be"
+        ],
+        "answer": 0,
+        "explanation": "need + to be + past participle."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "c1pa-q1",
+        "type": "mcq",
+        "prompt": "He is believed ___ the money last year.",
+        "options": [
+          "to steal",
+          "to have stolen",
+          "stealing",
+          "being stolen"
+        ],
+        "answer": 1,
+        "explanation": "Past action → to have + past participle."
+      },
+      {
+        "id": "c1pa-q2",
+        "type": "gap",
+        "prompt": "Our luggage ___ lost at the airport. (informal passive, past)",
+        "accepted": [
+          "got"
+        ],
+        "explanation": "get passive: got lost."
+      },
+      {
+        "id": "c1pa-q3",
+        "type": "truefalse",
+        "prompt": "\"She avoids being photographed\" uses a passive gerund.",
+        "answer": true,
+        "explanation": "being + past participle."
+      },
+      {
+        "id": "c1pa-q4",
+        "type": "mcq",
+        "prompt": "This problem deserves ___ seriously.",
+        "options": [
+          "to take",
+          "to be taken",
+          "taking",
+          "be taken"
+        ],
+        "answer": 1,
+        "explanation": "deserve + to be + pp."
+      },
+      {
+        "id": "c1pa-q5",
+        "type": "mcq",
+        "prompt": "He got ___ after only a year.",
+        "options": [
+          "promote",
+          "promoted",
+          "promoting",
+          "to promote"
+        ],
+        "answer": 1,
+        "explanation": "get + past participle."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "I hate to be interrupt.",
+        "right": "I hate being interrupted.",
+        "why": "being + past participle."
+      },
+      {
+        "wrong": "The project needs finishing to be.",
+        "right": "The project needs to be finished.",
+        "why": "Passive infinitive."
+      }
+    ]
+  },
+  {
+    "id": "c1-v-economy",
+    "unitId": "c1-u9",
+    "level": "C1",
+    "category": "vocabulary",
+    "skill": "vocabulary",
+    "version": 1,
+    "title": "Business and economics",
+    "minutes": 14,
+    "objective": "Discuss companies, markets and economic trends precisely.",
+    "sections": [
+      {
+        "heading": "Company vocabulary",
+        "en": "revenue (money earned) · profit margin · stakeholder · shareholder · market share · turnover · merger · acquisition · start-up · scale up.",
+        "examples": [
+          "Revenue grew by 12% while costs remained stable.",
+          "The merger increased their market share."
+        ]
+      },
+      {
+        "heading": "The economy",
+        "en": "inflation · recession · GDP · interest rates · unemployment rate · supply and demand · a booming / sluggish economy.",
+        "fr": "« chiffre d'affaires » = revenue / turnover.",
+        "examples": [
+          "High inflation reduces purchasing power.",
+          "The central bank raised interest rates."
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "c1ec-v1",
+        "word": "revenue",
+        "ipa": "/ˈrevənjuː/",
+        "pos": "noun",
+        "definition": "money a company earns from sales",
+        "fr": "chiffre d'affaires",
+        "example": "Annual revenue reached $5m.",
+        "context": "Business"
+      },
+      {
+        "id": "c1ec-v2",
+        "word": "stakeholder",
+        "ipa": "/ˈsteɪkhəʊldə/",
+        "pos": "noun",
+        "definition": "a person or group affected by a project",
+        "fr": "partie prenante",
+        "example": "We consulted all stakeholders.",
+        "context": "Business"
+      },
+      {
+        "id": "c1ec-v3",
+        "word": "inflation",
+        "ipa": "/ɪnˈfleɪʃn/",
+        "pos": "noun",
+        "definition": "a general rise in prices",
+        "fr": "inflation",
+        "example": "Inflation hit 8% last year.",
+        "context": "Economy"
+      },
+      {
+        "id": "c1ec-v4",
+        "word": "sluggish",
+        "ipa": "/ˈslʌɡɪʃ/",
+        "pos": "adjective",
+        "definition": "slow-moving, weak",
+        "fr": "atone, au ralenti",
+        "example": "Growth remains sluggish.",
+        "context": "Economy"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c1ec-p1",
+        "type": "mcq",
+        "prompt": "Money a company earns from sales:",
+        "options": [
+          "revenue",
+          "debt",
+          "stake"
+        ],
+        "answer": 0,
+        "explanation": "Revenue = the money a company earns from sales."
+      },
+      {
+        "id": "c1ec-p2",
+        "type": "mcq",
+        "prompt": "Two companies joining together:",
+        "options": [
+          "merger",
+          "recession",
+          "inflation"
+        ],
+        "answer": 0,
+        "explanation": "A merger is when two companies join to form one."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "c1ec-q1",
+        "type": "mcq",
+        "prompt": "A general rise in prices:",
+        "options": [
+          "deflation",
+          "inflation",
+          "recession",
+          "GDP"
+        ],
+        "answer": 1,
+        "explanation": "Inflation is a general rise in prices."
+      },
+      {
+        "id": "c1ec-q2",
+        "type": "gap",
+        "prompt": "All the people affected by a project are its ___.",
+        "accepted": [
+          "stakeholders"
+        ],
+        "explanation": "stakeholders."
+      },
+      {
+        "id": "c1ec-q3",
+        "type": "truefalse",
+        "prompt": "A 'sluggish' economy is growing fast.",
+        "answer": false,
+        "explanation": "Sluggish = slow, weak."
+      },
+      {
+        "id": "c1ec-q4",
+        "type": "mcq",
+        "prompt": "Buying another company:",
+        "options": [
+          "acquisition",
+          "merger",
+          "turnover",
+          "margin"
+        ],
+        "answer": 0,
+        "explanation": "An acquisition is when one company buys another."
+      },
+      {
+        "id": "c1ec-q5",
+        "type": "mcq",
+        "prompt": "The central bank ___ interest rates.",
+        "options": [
+          "raised",
+          "rose",
+          "grew",
+          "rised"
+        ],
+        "answer": 0,
+        "explanation": "raise (transitive) → raised."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "the business figure",
+        "right": "revenue / turnover",
+        "why": "False friend for « chiffre d'affaires »."
+      },
+      {
+        "wrong": "Interest rates were raised up.",
+        "right": "Interest rates were raised.",
+        "why": "No 'up'."
+      }
+    ]
+  },
+  {
+    "id": "c1-g-emphasis",
+    "unitId": "c1-u10",
+    "level": "C1",
+    "category": "grammar",
+    "skill": "grammar",
+    "version": 1,
+    "title": "Emphasis: do, so, such, the very",
+    "minutes": 12,
+    "objective": "Add emphasis with auxiliary do, so/such and intensifiers.",
+    "sections": [
+      {
+        "heading": "Emphatic do",
+        "en": "Add do / does / did before the verb to contradict or insist.",
+        "fr": "Très naturel à l'oral : « I do understand! » = je comprends vraiment !",
+        "examples": [
+          "I do understand your concerns.",
+          "She did call you — check your phone.",
+          "Do sit down."
+        ]
+      },
+      {
+        "heading": "so / such / the very",
+        "en": "so + adjective · such (a) + adjective + noun · the very + noun (exactly) · by far + superlative.",
+        "examples": [
+          "It was such a difficult decision.",
+          "The talk was so inspiring.",
+          "That's the very book I was looking for.",
+          "It's by far the best option."
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "c1em-v1",
+        "word": "by far",
+        "ipa": "/baɪ fɑː/",
+        "pos": "phrase",
+        "definition": "by a great amount",
+        "fr": "de loin",
+        "example": "It's by far the cheapest.",
+        "context": "Emphasis"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c1em-p1",
+        "type": "mcq",
+        "prompt": "It was ___ a good film!",
+        "options": [
+          "so",
+          "such",
+          "very"
+        ],
+        "answer": 1,
+        "explanation": "such a + adjective + noun."
+      },
+      {
+        "id": "c1em-p2",
+        "type": "mcq",
+        "prompt": "I ___ want to help, honestly.",
+        "options": [
+          "do",
+          "am",
+          "does"
+        ],
+        "answer": 0,
+        "explanation": "Emphatic do (do + base verb) insists that something is true."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "c1em-q1",
+        "type": "mcq",
+        "prompt": "She ___ finish the report — I saw it.",
+        "options": [
+          "did",
+          "do",
+          "does",
+          "was"
+        ],
+        "answer": 0,
+        "explanation": "Past emphatic: did + base verb."
+      },
+      {
+        "id": "c1em-q2",
+        "type": "gap",
+        "prompt": "It's ___ far the most popular choice. (2 letters)",
+        "accepted": [
+          "by"
+        ],
+        "explanation": "by far + superlative."
+      },
+      {
+        "id": "c1em-q3",
+        "type": "truefalse",
+        "prompt": "\"That's the very thing I needed\" means exactly that thing.",
+        "answer": true,
+        "explanation": "the very = exactly."
+      },
+      {
+        "id": "c1em-q4",
+        "type": "mcq",
+        "prompt": "The view was ___ beautiful that we stayed for hours.",
+        "options": [
+          "such",
+          "so",
+          "very",
+          "too"
+        ],
+        "answer": 1,
+        "explanation": "so + adjective + that."
+      },
+      {
+        "id": "c1em-q5",
+        "type": "mcq",
+        "prompt": "Which is correct?",
+        "options": [
+          "She does speaks French.",
+          "She does speak French.",
+          "She do speak French.",
+          "She did speaks French."
+        ],
+        "answer": 1,
+        "explanation": "Auxiliary + base verb."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "It was so a long day.",
+        "right": "It was such a long day.",
+        "why": "such a + adjective + noun."
+      },
+      {
+        "wrong": "He did went.",
+        "right": "He did go.",
+        "why": "Base verb after did."
+      }
+    ]
+  },
+  {
+    "id": "c1-v-reporting-verbs",
+    "unitId": "c1-u10",
+    "level": "C1",
+    "category": "vocabulary",
+    "skill": "vocabulary",
+    "version": 1,
+    "title": "Nuanced reporting verbs",
+    "minutes": 14,
+    "objective": "Report sources precisely in essays: assert, contend, concede, refute, acknowledge.",
+    "sections": [
+      {
+        "heading": "Strength and stance",
+        "en": "Neutral: state, note, report. Strong: assert, maintain, contend, insist. Agreeing: acknowledge, concede. Rejecting: refute (prove wrong), dispute, reject. Tentative: suggest, imply, speculate.",
+        "fr": "« refute » = prouver que c'est faux (pas seulement nier).",
+        "examples": [
+          "Smith contends that remote work boosts productivity.",
+          "The authors concede that the sample was small.",
+          "Later studies refuted this claim."
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "c1rv-v1",
+        "word": "contend",
+        "ipa": "/kənˈtend/",
+        "pos": "verb",
+        "definition": "to argue strongly that something is true",
+        "fr": "soutenir, affirmer",
+        "example": "Critics contend that the policy failed.",
+        "context": "Academic writing"
+      },
+      {
+        "id": "c1rv-v2",
+        "word": "refute",
+        "ipa": "/rɪˈfjuːt/",
+        "pos": "verb",
+        "definition": "to prove a claim wrong",
+        "fr": "réfuter",
+        "example": "The data refute this hypothesis.",
+        "context": "Academic writing"
+      },
+      {
+        "id": "c1rv-v3",
+        "word": "concede",
+        "ipa": "/kənˈsiːd/",
+        "pos": "verb",
+        "definition": "to admit something, often unwillingly",
+        "fr": "concéder",
+        "example": "He conceded that the cost was high.",
+        "context": "Argument"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c1rv-p1",
+        "type": "mcq",
+        "prompt": "Prove a claim wrong:",
+        "options": [
+          "refute",
+          "concede",
+          "imply"
+        ],
+        "answer": 0,
+        "explanation": "Refute = prove that a claim is wrong."
+      },
+      {
+        "id": "c1rv-p2",
+        "type": "mcq",
+        "prompt": "Admit a point against your own view:",
+        "options": [
+          "concede",
+          "assert",
+          "refute"
+        ],
+        "answer": 0,
+        "explanation": "Concede = admit a point against your own view."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "c1rv-q1",
+        "type": "mcq",
+        "prompt": "Which verb is tentative?",
+        "options": [
+          "assert",
+          "insist",
+          "suggest",
+          "maintain"
+        ],
+        "answer": 2,
+        "explanation": "suggest is cautious."
+      },
+      {
+        "id": "c1rv-q2",
+        "type": "gap",
+        "prompt": "The authors ___ that their sample was limited. (admit)",
+        "accepted": [
+          "acknowledge",
+          "concede",
+          "admit"
+        ],
+        "explanation": "acknowledge / concede."
+      },
+      {
+        "id": "c1rv-q3",
+        "type": "truefalse",
+        "prompt": "\"Refute\" just means to say you disagree.",
+        "answer": false,
+        "explanation": "Refute = prove wrong; dispute = disagree."
+      },
+      {
+        "id": "c1rv-q4",
+        "type": "mcq",
+        "prompt": "Critics ___ that the reform has failed. (argue strongly)",
+        "options": [
+          "contend",
+          "concede",
+          "imply",
+          "note"
+        ],
+        "answer": 0,
+        "explanation": "Contend = argue strongly that something is true."
+      },
+      {
+        "id": "c1rv-q5",
+        "type": "mcq",
+        "prompt": "The report ___ that 40% of users left. (neutral)",
+        "options": [
+          "states",
+          "refutes",
+          "concedes",
+          "insists"
+        ],
+        "answer": 0,
+        "explanation": "states = neutral."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "He refuted the accusation. (just denied)",
+        "right": "He denied the accusation.",
+        "why": "refute = prove wrong."
+      },
+      {
+        "wrong": "The study suggests to change…",
+        "right": "The study suggests changing… / that we change…",
+        "why": "suggest + -ing or that."
+      }
+    ]
+  },
+  {
+    "id": "c1-g-modals-nuance",
+    "unitId": "c1-u11",
+    "level": "C1",
+    "category": "grammar",
+    "skill": "grammar",
+    "version": 1,
+    "title": "Had better, be supposed to, needn't have",
+    "minutes": 14,
+    "objective": "Use nuanced modal expressions for advice, expectations and unnecessary actions.",
+    "sections": [
+      {
+        "heading": "Advice and expectations",
+        "en": "had better (strong advice, warning) · be supposed to (expected / planned, often not happening) · be meant to · be to (formal arrangement).",
+        "examples": [
+          "You'd better leave now, or you'll miss the train.",
+          "We're supposed to submit it today, but the server's down.",
+          "The president is to visit Lomé next week."
+        ]
+      },
+      {
+        "heading": "Necessity in the past",
+        "en": "needn't have + pp = did it, but it wasn't necessary. didn't need to = wasn't necessary (usually not done). should have + pp = was a good idea but not done.",
+        "fr": "« Tu n'aurais pas eu besoin de… » = You needn't have…",
+        "examples": [
+          "You needn't have brought food — we'd already eaten.",
+          "I didn't need to queue; I had a fast pass."
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "c1mn-v1",
+        "word": "be supposed to",
+        "ipa": "/bi səˈpəʊzd tə/",
+        "pos": "phrase",
+        "definition": "to be expected to do something",
+        "fr": "être censé",
+        "example": "I'm supposed to be at work.",
+        "context": "Expectations"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c1mn-p1",
+        "type": "mcq",
+        "prompt": "You ___ hurry — the shop closes in 5 minutes!",
+        "options": [
+          "had better",
+          "are supposed",
+          "needn't"
+        ],
+        "answer": 0,
+        "explanation": "Strong advice → had better."
+      },
+      {
+        "id": "c1mn-p2",
+        "type": "mcq",
+        "prompt": "I ___ be working today, but I'm ill.",
+        "options": [
+          "am supposed to",
+          "had better",
+          "needn't"
+        ],
+        "answer": 0,
+        "explanation": "Expectation not happening → supposed to."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "c1mn-q1",
+        "type": "mcq",
+        "prompt": "You ___ cooked — I'd ordered pizza. (you cooked, unnecessarily)",
+        "options": [
+          "needn't have",
+          "didn't need",
+          "had better",
+          "should"
+        ],
+        "answer": 0,
+        "explanation": "Done but unnecessary → needn't have."
+      },
+      {
+        "id": "c1mn-q2",
+        "type": "gap",
+        "prompt": "You'd ___ not tell anyone. (strong advice)",
+        "accepted": [
+          "better"
+        ],
+        "explanation": "had better (not)."
+      },
+      {
+        "id": "c1mn-q3",
+        "type": "truefalse",
+        "prompt": "\"The minister is to resign\" can describe a formal arrangement.",
+        "answer": true,
+        "explanation": "be to = formal plan."
+      },
+      {
+        "id": "c1mn-q4",
+        "type": "mcq",
+        "prompt": "You ___ better call him before it's too late.",
+        "options": [
+          "had",
+          "have",
+          "would",
+          "should"
+        ],
+        "answer": 0,
+        "explanation": "had better + base verb (no to): You'd better call him."
+      },
+      {
+        "id": "c1mn-q5",
+        "type": "mcq",
+        "prompt": "\"You weren't supposed to tell her!\" means…",
+        "options": [
+          "You had permission",
+          "It was agreed you wouldn't",
+          "It was easy",
+          "You forgot"
+        ],
+        "answer": 1,
+        "explanation": "Expectation broken."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "You had better to go.",
+        "right": "You had better go.",
+        "why": "No 'to' after had better."
+      },
+      {
+        "wrong": "I'm supposed working.",
+        "right": "I'm supposed to be working.",
+        "why": "supposed to + verb."
+      }
+    ]
+  },
+  {
+    "id": "c1-v-politics",
+    "unitId": "c1-u11",
+    "level": "C1",
+    "category": "vocabulary",
+    "skill": "vocabulary",
+    "version": 1,
+    "title": "Government and policy",
+    "minutes": 14,
+    "objective": "Discuss policies, laws and public debates with precise vocabulary.",
+    "sections": [
+      {
+        "heading": "Key terms",
+        "en": "legislation · policy · bill (a proposed law) · implement · enforce · regulation · constituency · accountability · transparency · public funding.",
+        "examples": [
+          "The bill was passed by parliament.",
+          "The new regulation is difficult to enforce."
+        ]
+      },
+      {
+        "heading": "Debating policy",
+        "en": "advocate (for) · oppose · call for · a controversial measure · unintended consequences · weigh the costs and benefits.",
+        "fr": "« politique » = policy (mesures) vs politics (vie politique).",
+        "examples": [
+          "Activists are calling for stricter regulation.",
+          "We must weigh the costs and benefits before implementing it."
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "c1po-v1",
+        "word": "enforce",
+        "ipa": "/ɪnˈfɔːs/",
+        "pos": "verb",
+        "definition": "to make people obey a law",
+        "fr": "faire appliquer",
+        "example": "The rule is hard to enforce.",
+        "context": "Law"
+      },
+      {
+        "id": "c1po-v2",
+        "word": "accountability",
+        "ipa": "/əˌkaʊntəˈbɪləti/",
+        "pos": "noun",
+        "definition": "being responsible and able to explain your actions",
+        "fr": "responsabilité, redevabilité",
+        "example": "Citizens demand accountability.",
+        "context": "Governance"
+      },
+      {
+        "id": "c1po-v3",
+        "word": "bill",
+        "ipa": "/bɪl/",
+        "pos": "noun",
+        "definition": "a proposed law",
+        "fr": "projet de loi",
+        "example": "The bill was rejected.",
+        "context": "Law"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c1po-p1",
+        "type": "mcq",
+        "prompt": "A proposed law:",
+        "options": [
+          "bill",
+          "policy",
+          "verdict"
+        ],
+        "answer": 0,
+        "explanation": "A bill is a proposed law, before it is passed."
+      },
+      {
+        "id": "c1po-p2",
+        "type": "mcq",
+        "prompt": "Make people obey a law:",
+        "options": [
+          "enforce",
+          "advocate",
+          "elect"
+        ],
+        "answer": 0,
+        "explanation": "Enforce = make people obey a law or rule."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "c1po-q1",
+        "type": "mcq",
+        "prompt": "« La politique de l'entreprise » =",
+        "options": [
+          "the company politics",
+          "the company policy",
+          "the company police",
+          "the company polity"
+        ],
+        "answer": 1,
+        "explanation": "policy = rules and plans."
+      },
+      {
+        "id": "c1po-q2",
+        "type": "gap",
+        "prompt": "Citizens demand transparency and ___ from leaders. (responsibility)",
+        "accepted": [
+          "accountability"
+        ],
+        "explanation": "accountability."
+      },
+      {
+        "id": "c1po-q3",
+        "type": "truefalse",
+        "prompt": "\"Unintended consequences\" are results nobody planned.",
+        "answer": true,
+        "explanation": "unintended = not planned."
+      },
+      {
+        "id": "c1po-q4",
+        "type": "mcq",
+        "prompt": "To publicly support a cause:",
+        "options": [
+          "advocate",
+          "enforce",
+          "repeal",
+          "implement"
+        ],
+        "answer": 0,
+        "explanation": "advocate for."
+      },
+      {
+        "id": "c1po-q5",
+        "type": "mcq",
+        "prompt": "Put a new law into action:",
+        "options": [
+          "implement",
+          "debate",
+          "draft",
+          "oppose"
+        ],
+        "answer": 0,
+        "explanation": "Implement = put a decision or law into action."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "the politic of the government",
+        "right": "the government's policy",
+        "why": "policy vs politics."
+      },
+      {
+        "wrong": "They enforced people to obey.",
+        "right": "They forced people to obey. / They enforced the law.",
+        "why": "enforce a law, not a person."
+      }
+    ]
+  },
+  {
+    "id": "c1-e-reports",
+    "unitId": "c1-u12",
+    "level": "C1",
+    "category": "everyday",
+    "skill": "vocabulary",
+    "version": 1,
+    "title": "Writing reports",
+    "minutes": 14,
+    "objective": "Write a clear professional or academic report with headings, findings and recommendations.",
+    "sections": [
+      {
+        "heading": "Structure",
+        "en": "Title · Introduction (aim) · Findings (with subheadings) · Conclusion · Recommendations. Use headings, short paragraphs and an impersonal tone.",
+        "examples": [
+          "The aim of this report is to evaluate…",
+          "This report outlines the main findings of the survey."
+        ]
+      },
+      {
+        "heading": "Key phrases",
+        "en": "It was found that… · The majority of respondents… · A significant proportion… · In light of these findings, it is recommended that… · It would be advisable to…",
+        "fr": "« Il est recommandé que » = it is recommended that + subject + base verb.",
+        "examples": [
+          "The majority of respondents found the course useful.",
+          "It is recommended that the library extend its opening hours."
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "c1re-v1",
+        "word": "respondent",
+        "ipa": "/rɪˈspɒndənt/",
+        "pos": "noun",
+        "definition": "a person who answers a survey",
+        "fr": "répondant",
+        "example": "Most respondents agreed.",
+        "context": "Surveys"
+      },
+      {
+        "id": "c1re-v2",
+        "word": "advisable",
+        "ipa": "/ədˈvaɪzəbl/",
+        "pos": "adjective",
+        "definition": "sensible, recommended",
+        "fr": "conseillé",
+        "example": "It would be advisable to delay.",
+        "context": "Recommendations"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c1re-p1",
+        "type": "mcq",
+        "prompt": "Opening a report:",
+        "options": [
+          "The aim of this report is to…",
+          "Hi everyone, so…",
+          "Once upon a time…"
+        ],
+        "answer": 0,
+        "explanation": "State the aim."
+      },
+      {
+        "id": "c1re-p2",
+        "type": "mcq",
+        "prompt": "A person who answers a survey:",
+        "options": [
+          "respondent",
+          "responder",
+          "answerer"
+        ],
+        "answer": 0,
+        "explanation": "A respondent is someone who answers a survey."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "c1re-q1",
+        "type": "mcq",
+        "prompt": "It is recommended that the company ___ its prices.",
+        "options": [
+          "reviews",
+          "review",
+          "reviewed",
+          "to review"
+        ],
+        "answer": 1,
+        "explanation": "Subjunctive after recommend that: base verb."
+      },
+      {
+        "id": "c1re-q2",
+        "type": "gap",
+        "prompt": "In ___ of these findings, we propose three changes.",
+        "accepted": [
+          "light"
+        ],
+        "explanation": "In light of = considering."
+      },
+      {
+        "id": "c1re-q3",
+        "type": "truefalse",
+        "prompt": "Reports usually use headings and an impersonal tone.",
+        "answer": true,
+        "explanation": "Clear structure, impersonal style."
+      },
+      {
+        "id": "c1re-q4",
+        "type": "mcq",
+        "prompt": "\"The majority of respondents\" means…",
+        "options": [
+          "a few people",
+          "most people who answered",
+          "all experts",
+          "the authors"
+        ],
+        "answer": 1,
+        "explanation": "Most of those who answered."
+      },
+      {
+        "id": "c1re-q5",
+        "type": "mcq",
+        "prompt": "Best recommendation phrase:",
+        "options": [
+          "It would be advisable to…",
+          "You must do it!",
+          "Whatever.",
+          "I think maybe…"
+        ],
+        "answer": 0,
+        "explanation": "Formal, polite recommendation."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "It is recommended that he reviews.",
+        "right": "It is recommended that he review.",
+        "why": "Formal subjunctive."
+      },
+      {
+        "wrong": "The respondants",
+        "right": "The respondents",
+        "why": "Spelling."
+      }
+    ]
+  },
+  {
+    "id": "c1-v-figurative",
+    "unitId": "c1-u12",
+    "level": "C1",
+    "category": "vocabulary",
+    "skill": "vocabulary",
+    "version": 1,
+    "title": "Figurative language in the news",
+    "minutes": 12,
+    "objective": "Understand metaphors and figurative expressions in articles and talks.",
+    "sections": [
+      {
+        "heading": "Common metaphors",
+        "en": "a double-edged sword (good and bad) · the tip of the iceberg (a small visible part of a big problem) · a wake-up call (a warning) · a slippery slope (leading to worse things) · a level playing field (fair conditions) · a game changer (something that changes everything).",
+        "fr": "Fréquentes dans la presse et les conférences — utiles en compréhension C1.",
+        "examples": [
+          "Social media is a double-edged sword.",
+          "The scandal is just the tip of the iceberg.",
+          "The pandemic was a wake-up call for health systems."
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "c1fi-v1",
+        "word": "game changer",
+        "ipa": "/ˈɡeɪm tʃeɪndʒə/",
+        "pos": "noun",
+        "definition": "something that completely changes a situation",
+        "fr": "révolution, tournant",
+        "example": "Mobile money was a game changer.",
+        "context": "Media"
+      },
+      {
+        "id": "c1fi-v2",
+        "word": "slippery slope",
+        "ipa": "/ˈslɪpəri sləʊp/",
+        "pos": "noun",
+        "definition": "a first step that leads to worse problems",
+        "fr": "pente glissante",
+        "example": "Censorship is a slippery slope.",
+        "context": "Argument"
+      }
+    ],
+    "practice": [
+      {
+        "id": "c1fi-p1",
+        "type": "mcq",
+        "prompt": "Good and bad at the same time:",
+        "options": [
+          "a double-edged sword",
+          "a wake-up call",
+          "a game changer"
+        ],
+        "answer": 0,
+        "explanation": "double-edged sword."
+      },
+      {
+        "id": "c1fi-p2",
+        "type": "mcq",
+        "prompt": "Fair conditions for everyone:",
+        "options": [
+          "a level playing field",
+          "a slippery slope",
+          "the tip of the iceberg"
+        ],
+        "answer": 0,
+        "explanation": "level playing field."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "c1fi-q1",
+        "type": "mcq",
+        "prompt": "A warning that makes people act:",
+        "options": [
+          "a wake-up call",
+          "a game changer",
+          "a red herring",
+          "a white elephant"
+        ],
+        "answer": 0,
+        "explanation": "wake-up call."
+      },
+      {
+        "id": "c1fi-q2",
+        "type": "gap",
+        "prompt": "These cases are only the tip of the ___.",
+        "accepted": [
+          "iceberg"
+        ],
+        "explanation": "the tip of the iceberg."
+      },
+      {
+        "id": "c1fi-q3",
+        "type": "truefalse",
+        "prompt": "A 'game changer' completely transforms a situation.",
+        "answer": true,
+        "explanation": "game changer."
+      },
+      {
+        "id": "c1fi-q4",
+        "type": "mcq",
+        "prompt": "\"Allowing this would be a slippery slope\" means…",
+        "options": [
+          "it's safe",
+          "it could lead to worse things",
+          "it's fair",
+          "it's easy"
+        ],
+        "answer": 1,
+        "explanation": "Leads to worse consequences."
+      },
+      {
+        "id": "c1fi-q5",
+        "type": "mcq",
+        "prompt": "Which is NOT a metaphor?",
+        "options": [
+          "a wake-up call",
+          "the tip of the iceberg",
+          "a level playing field",
+          "a red car"
+        ],
+        "answer": 3,
+        "explanation": "A red car is literal."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "a sword with two edges",
+        "right": "a double-edged sword",
+        "why": "Fixed expression."
+      },
+      {
+        "wrong": "the top of the iceberg",
+        "right": "the tip of the iceberg",
+        "why": "Fixed expression."
       }
     ]
   }

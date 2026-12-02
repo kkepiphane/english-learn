@@ -1,5 +1,5 @@
 import { db } from '../db/db'
-import { BASICS, UNITS, getLesson, lessonsFor } from '../content'
+import { BASICS, TRACKS, UNITS, getLesson, lessonsFor, trackLessons } from '../content'
 import { LEVELS, type Exercise, type Lesson, type Level } from '../content/types'
 import { shuffle } from './exercise'
 
@@ -13,6 +13,7 @@ export const MIX_ID = 'mix'
 export const levelSprintId = (l: Level) => `level-${l}`
 export const skillSprintId = (l: Level, s: 'gram' | 'vocab') => `${s}-${l}`
 export const unitSprintId = (unitId: string) => `unit-${unitId}`
+export const trackSprintId = (track: string) => `track-${track}`
 
 /** Word ordering is too slow for a sprint. */
 const fast = (items: Exercise[]) => items.filter((i) => i.type !== 'order')
@@ -23,6 +24,8 @@ export interface SprintInfo {
   seconds: number
   /** Level tab to go back to. */
   level: Level
+  /** Learn tab to go back to when it isn't a level (a specialty track). */
+  back?: string
   pool: Exercise[]
 }
 
@@ -36,7 +39,9 @@ export function sprintInfo(id: string): SprintInfo | undefined {
     if (id === skillSprintId(l, 'vocab')) return { title: `${l} vocabulary sprint`, seconds: SPRINT_SECONDS.skill, level: l, pool: lessonItems(lessonsFor(l).filter((x) => x.category !== 'grammar')) }
   }
   const unit = UNITS.find((u) => id === unitSprintId(u.id))
-  if (unit) return { title: `${unit.title} sprint`, seconds: SPRINT_SECONDS.unit, level: unit.level, pool: lessonItems(unit.lessonIds.map((x) => getLesson(x)!)) }
+  if (unit) return { title: `${unit.title} sprint`, seconds: SPRINT_SECONDS.unit, level: unit.level, back: unit.track, pool: lessonItems(unit.lessonIds.map((x) => getLesson(x)!)) }
+  const track = TRACKS.find((t) => id === trackSprintId(t.id))
+  if (track) return { title: `${track.name} sprint`, seconds: SPRINT_SECONDS.level, level: 'B2', back: track.id, pool: lessonItems(trackLessons(track.id)) }
   return undefined
 }
 

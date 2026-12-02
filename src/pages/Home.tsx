@@ -12,11 +12,11 @@ import { loadRewardData } from '../lib/rewardData'
 import { dueReviews, loadReviewStates, nextReview, REVIEW_LABELS, REVIEW_XP } from '../lib/review'
 import { addCards, claimChest } from '../lib/repo'
 import { celebrate } from '../lib/fx'
-import { lessonsFor, getLesson, availableLevels } from '../content'
+import { lessonsFor, getLesson, availableLevels, trackLessons } from '../content'
 import { buildBites } from '../lib/lessonDeck'
 import { DREAMS, EXAM_RANGE, daysLeft, dreamTitle, records, weekVsWeek, whyOf } from '../lib/goals'
 import { LEVELS, type Level } from '../content/types'
-import { ArrowRight, ArrowsClockwise, CaretRight, Snowflake, Cards, Check, Compass, Fire, Flag, Lightning, Plus, Trophy } from '@phosphor-icons/react'
+import { ArrowRight, ArrowsClockwise, CaretRight, Database, Microphone, Snowflake, Cards, Check, Compass, Fire, Flag, Lightning, Plus, Trophy } from '@phosphor-icons/react'
 import { DREAM_ICON } from '../components/dreamIcons'
 import type { Profile, StudySession, LessonProgress } from '../db/db'
 
@@ -173,6 +173,24 @@ export default function Home() {
       ) : upcoming && (
         <p className="flex items-center gap-2 px-1 text-sm text-ink-500"><ArrowsClockwise className="text-brand-500" aria-hidden />Next review: <span className="font-semibold text-ink-700 dark:text-ink-200">{upcoming.lesson.title}</span> in {Math.max(1, Math.ceil((upcoming.due - Date.now()) / 86_400_000))} days</p>
       )}
+
+      {profile.tracks?.includes('bigdata') && (() => {
+        const bd = trackLessons('bigdata')
+        const nextBd = bd.find((l) => !doneIds.has(l.id))
+        return (
+          <Link to={nextBd ? `/learn/lesson/${nextBd.id}` : '/learn?level=bigdata'} className="card flex items-center gap-3 p-4 shadow-[0_4px_0_0_theme(colors.ink.200)] transition active:translate-y-[2px] active:shadow-[0_2px_0_0_theme(colors.ink.200)] dark:shadow-[0_4px_0_0_theme(colors.ink.950)]">
+            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-brand-600 text-white shadow-[0_3px_0_0_theme(colors.brand.800)]" aria-hidden><Database size={26} /></span>
+            <span className="min-w-0 flex-1"><span className="label">Master Big Data · {bd.filter((l) => doneIds.has(l.id)).length}/{bd.length}</span><span className="block truncate font-display font-extrabold">{nextBd ? nextBd.title : 'Course complete!'}</span></span>
+            <CaretRight className="text-ink-300" weight="bold" aria-hidden />
+          </Link>
+        )
+      })()}
+
+      <Link to="/talk" className="card flex items-center gap-3 p-4 shadow-[0_4px_0_0_theme(colors.ink.200)] transition active:translate-y-[2px] active:shadow-[0_2px_0_0_theme(colors.ink.200)] dark:shadow-[0_4px_0_0_theme(colors.ink.950)]">
+        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-flame-500 text-white shadow-[0_3px_0_0_theme(colors.flame.700)]" aria-hidden><Microphone size={26} /></span>
+        <span className="flex-1"><span className="block font-display font-extrabold">Speak now</span><span className="text-sm text-ink-500">A short conversation, out loud</span></span>
+        <CaretRight className="text-ink-300" weight="bold" aria-hidden />
+      </Link>
 
       <YouVsYou sessions={data.sessions} />
 

@@ -1,0 +1,1389 @@
+[
+  {
+    "id": "bd-v-data-basics",
+    "unitId": "bd-u1",
+    "level": "B2",
+    "category": "vocabulary",
+    "skill": "vocabulary",
+    "version": 1,
+    "title": "Data fundamentals",
+    "minutes": 14,
+    "objective": "Name the building blocks of data: datasets, records, variables and the 5 Vs of Big Data.",
+    "sections": [
+      {
+        "heading": "Datasets and their parts",
+        "en": "A dataset is a collection of data. Each row is a record (or observation); each column is a variable (or feature, field). Data can be structured (tables), semi-structured (JSON, XML) or unstructured (text, images, video).",
+        "fr": "« Une donnée » = a data point. « Les données » = data (souvent singulier en anglais courant : the data is…; pluriel en écriture académique : the data are…).",
+        "examples": [
+          "The dataset contains 2 million records and 35 variables.",
+          "Customer reviews are unstructured data.",
+          "Each row represents one transaction."
+        ]
+      },
+      {
+        "heading": "The 5 Vs of Big Data",
+        "en": "Volume (how much), Velocity (how fast it arrives), Variety (how many formats), Veracity (how reliable), Value (how useful).",
+        "table": [
+          [
+            "V",
+            "Question",
+            "Example"
+          ],
+          [
+            "Volume",
+            "How much?",
+            "Petabytes of sensor logs"
+          ],
+          [
+            "Velocity",
+            "How fast?",
+            "Real-time payment streams"
+          ],
+          [
+            "Variety",
+            "Which formats?",
+            "Tables, text, images"
+          ],
+          [
+            "Veracity",
+            "How reliable?",
+            "Missing or duplicated values"
+          ],
+          [
+            "Value",
+            "What benefit?",
+            "Better decisions"
+          ]
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "bdb-v1",
+        "word": "dataset",
+        "ipa": "/ˈdeɪtəset/",
+        "pos": "noun",
+        "definition": "a structured collection of data",
+        "fr": "jeu de données",
+        "example": "We downloaded a public dataset.",
+        "context": "Data"
+      },
+      {
+        "id": "bdb-v2",
+        "word": "record",
+        "ipa": "/ˈrekɔːd/",
+        "pos": "noun",
+        "definition": "one row / one observation in a dataset",
+        "fr": "enregistrement",
+        "example": "Remove the duplicate records.",
+        "context": "Data"
+      },
+      {
+        "id": "bdb-v3",
+        "word": "variable",
+        "ipa": "/ˈveəriəbl/",
+        "pos": "noun",
+        "definition": "a characteristic measured for each record (a column)",
+        "fr": "variable",
+        "example": "Age is a numerical variable.",
+        "context": "Data"
+      },
+      {
+        "id": "bdb-v4",
+        "word": "unstructured",
+        "ipa": "/ʌnˈstrʌktʃəd/",
+        "pos": "adjective",
+        "definition": "without a predefined format, like text or images",
+        "fr": "non structuré",
+        "example": "Emails are unstructured data.",
+        "context": "Data types"
+      }
+    ],
+    "practice": [
+      {
+        "id": "bdb-p1",
+        "type": "mcq",
+        "prompt": "One row in a table is a…",
+        "options": [
+          "variable",
+          "record",
+          "schema"
+        ],
+        "answer": 1,
+        "explanation": "A row is a record (or observation)."
+      },
+      {
+        "id": "bdb-p2",
+        "type": "mcq",
+        "prompt": "Which V is about how fast data arrives?",
+        "options": [
+          "Volume",
+          "Velocity",
+          "Veracity"
+        ],
+        "answer": 1,
+        "explanation": "Velocity = speed of data generation and processing."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "bdb-q1",
+        "type": "mcq",
+        "prompt": "Images and free text are…",
+        "options": [
+          "structured data",
+          "unstructured data",
+          "metadata",
+          "variables"
+        ],
+        "answer": 1,
+        "explanation": "No predefined table format → unstructured."
+      },
+      {
+        "id": "bdb-q2",
+        "type": "mcq",
+        "prompt": "Which V is about the reliability of data?",
+        "options": [
+          "Value",
+          "Volume",
+          "Veracity",
+          "Variety"
+        ],
+        "answer": 2,
+        "explanation": "Veracity = trustworthiness and quality."
+      },
+      {
+        "id": "bdb-q3",
+        "type": "gap",
+        "prompt": "Each column of a table is a ___ (or feature).",
+        "accepted": [
+          "variable"
+        ],
+        "explanation": "Columns are variables / features / fields."
+      },
+      {
+        "id": "bdb-q4",
+        "type": "truefalse",
+        "prompt": "JSON files are an example of semi-structured data.",
+        "answer": true,
+        "explanation": "JSON has structure (keys) but no fixed table schema."
+      },
+      {
+        "id": "bdb-q5",
+        "type": "mcq",
+        "prompt": "The dataset ___ 2 million records.",
+        "options": [
+          "contains",
+          "is containing",
+          "contain",
+          "contents"
+        ],
+        "answer": 0,
+        "explanation": "State verb, present simple: contains."
+      },
+      {
+        "id": "bdb-q6",
+        "type": "mcq",
+        "prompt": "A public collection of data you can download is a…",
+        "options": [
+          "dataset",
+          "datum",
+          "database engine",
+          "record"
+        ],
+        "answer": 0,
+        "explanation": "A dataset is a structured collection of data."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "a data",
+        "right": "a data point / a piece of data",
+        "why": "data is not used with a."
+      },
+      {
+        "wrong": "informations",
+        "right": "information",
+        "why": "Uncountable."
+      }
+    ]
+  },
+  {
+    "id": "bd-v-stats",
+    "unitId": "bd-u1",
+    "level": "B2",
+    "category": "vocabulary",
+    "skill": "vocabulary",
+    "version": 1,
+    "title": "Talking about statistics",
+    "minutes": 16,
+    "objective": "Describe distributions, averages, correlations and outliers precisely.",
+    "sections": [
+      {
+        "heading": "Central tendency and spread",
+        "en": "mean (average) · median (middle value) · mode (most frequent) · range · variance · standard deviation · percentile.",
+        "fr": "Le « mean » est sensible aux valeurs extrêmes ; la « median » non.",
+        "examples": [
+          "The median income is lower than the mean because of a few very high salaries.",
+          "The standard deviation is small, so the values are close to the mean."
+        ]
+      },
+      {
+        "heading": "Relationships and anomalies",
+        "en": "There is a strong positive / weak negative correlation between X and Y. · An outlier is a value far from the others. · Correlation does not imply causation. · The result is statistically significant (p < 0.05).",
+        "examples": [
+          "Study time is positively correlated with exam scores.",
+          "We removed three outliers caused by sensor errors."
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "bds-v1",
+        "word": "median",
+        "ipa": "/ˈmiːdiən/",
+        "pos": "noun",
+        "definition": "the middle value when data are sorted",
+        "fr": "médiane",
+        "example": "The median age is 31.",
+        "context": "Statistics"
+      },
+      {
+        "id": "bds-v2",
+        "word": "outlier",
+        "ipa": "/ˈaʊtlaɪə/",
+        "pos": "noun",
+        "definition": "a value very different from the others",
+        "fr": "valeur aberrante",
+        "example": "Check the outliers before training.",
+        "context": "Statistics"
+      },
+      {
+        "id": "bds-v3",
+        "word": "correlation",
+        "ipa": "/ˌkɒrəˈleɪʃn/",
+        "pos": "noun",
+        "definition": "a statistical relationship between two variables",
+        "fr": "corrélation",
+        "example": "There's a weak correlation.",
+        "context": "Statistics"
+      },
+      {
+        "id": "bds-v4",
+        "word": "significant",
+        "ipa": "/sɪɡˈnɪfɪkənt/",
+        "pos": "adjective",
+        "definition": "unlikely to be due to chance (statistics)",
+        "fr": "significatif",
+        "example": "The difference is statistically significant.",
+        "context": "Statistics"
+      }
+    ],
+    "practice": [
+      {
+        "id": "bds-p1",
+        "type": "mcq",
+        "prompt": "The middle value of sorted data:",
+        "options": [
+          "mean",
+          "median",
+          "mode"
+        ],
+        "answer": 1,
+        "explanation": "Median = middle value."
+      },
+      {
+        "id": "bds-p2",
+        "type": "mcq",
+        "prompt": "A value far away from the rest:",
+        "options": [
+          "outlier",
+          "variance",
+          "feature"
+        ],
+        "answer": 0,
+        "explanation": "An outlier is an extreme or abnormal value."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "bds-q1",
+        "type": "mcq",
+        "prompt": "The most frequent value is the…",
+        "options": [
+          "mean",
+          "median",
+          "mode",
+          "range"
+        ],
+        "answer": 2,
+        "explanation": "Mode = most frequent value."
+      },
+      {
+        "id": "bds-q2",
+        "type": "mcq",
+        "prompt": "When one variable rises, the other falls: a ___ correlation.",
+        "options": [
+          "positive",
+          "negative",
+          "zero",
+          "causal"
+        ],
+        "answer": 1,
+        "explanation": "Opposite directions → negative correlation."
+      },
+      {
+        "id": "bds-q3",
+        "type": "truefalse",
+        "prompt": "A strong correlation proves that one variable causes the other.",
+        "answer": false,
+        "explanation": "Correlation does not imply causation."
+      },
+      {
+        "id": "bds-q4",
+        "type": "gap",
+        "prompt": "The ___ is the average of all the values. (4 letters)",
+        "accepted": [
+          "mean"
+        ],
+        "explanation": "mean = arithmetic average."
+      },
+      {
+        "id": "bds-q5",
+        "type": "mcq",
+        "prompt": "Which is most affected by a few extreme values?",
+        "options": [
+          "the median",
+          "the mean",
+          "the mode",
+          "the percentile"
+        ],
+        "answer": 1,
+        "explanation": "The mean is pulled by outliers."
+      },
+      {
+        "id": "bds-q6",
+        "type": "mcq",
+        "prompt": "p < 0.05 usually means the result is…",
+        "options": [
+          "statistically significant",
+          "an outlier",
+          "a mode",
+          "invalid"
+        ],
+        "answer": 0,
+        "explanation": "Conventional threshold for significance."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "The correlation proves that…",
+        "right": "The correlation suggests that…",
+        "why": "Correlation ≠ causation."
+      },
+      {
+        "wrong": "the mean of the datas",
+        "right": "the mean of the data",
+        "why": "data has no -s."
+      }
+    ]
+  },
+  {
+    "id": "bd-v-ml",
+    "unitId": "bd-u2",
+    "level": "B2",
+    "category": "vocabulary",
+    "skill": "vocabulary",
+    "version": 1,
+    "title": "Machine learning vocabulary",
+    "minutes": 16,
+    "objective": "Explain how a model is trained and evaluated.",
+    "sections": [
+      {
+        "heading": "Training a model",
+        "en": "We train a model on a training set and evaluate it on a test set. Inputs are features; the value to predict is the label (or target). Supervised learning uses labels; unsupervised learning finds patterns without labels (e.g. clustering).",
+        "examples": [
+          "We trained a random forest on 80% of the data.",
+          "The target variable is whether the customer churns.",
+          "Clustering grouped customers into five segments."
+        ]
+      },
+      {
+        "heading": "Evaluation and problems",
+        "en": "accuracy · precision · recall · F1-score · overfitting (great on training data, poor on new data) · underfitting · cross-validation · baseline.",
+        "fr": "Overfitting = le modèle « apprend par cœur » les données d'entraînement.",
+        "examples": [
+          "The model is overfitting: 99% on training data but 70% on the test set.",
+          "We used 5-fold cross-validation."
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "bdm-v1",
+        "word": "feature",
+        "ipa": "/ˈfiːtʃə/",
+        "pos": "noun",
+        "definition": "an input variable used by a model",
+        "fr": "variable explicative, caractéristique",
+        "example": "We engineered ten new features.",
+        "context": "ML"
+      },
+      {
+        "id": "bdm-v2",
+        "word": "label",
+        "ipa": "/ˈleɪbl/",
+        "pos": "noun",
+        "definition": "the correct answer the model learns to predict",
+        "fr": "étiquette, cible",
+        "example": "Each image has a label.",
+        "context": "ML"
+      },
+      {
+        "id": "bdm-v3",
+        "word": "overfitting",
+        "ipa": "/ˌəʊvəˈfɪtɪŋ/",
+        "pos": "noun",
+        "definition": "when a model fits training data too closely and generalises badly",
+        "fr": "surapprentissage",
+        "example": "Regularisation reduces overfitting.",
+        "context": "ML"
+      },
+      {
+        "id": "bdm-v4",
+        "word": "baseline",
+        "ipa": "/ˈbeɪslaɪn/",
+        "pos": "noun",
+        "definition": "a simple reference model to compare against",
+        "fr": "modèle de référence",
+        "example": "Our model beats the baseline by 8 points.",
+        "context": "Evaluation"
+      }
+    ],
+    "practice": [
+      {
+        "id": "bdm-p1",
+        "type": "mcq",
+        "prompt": "The value the model must predict is the…",
+        "options": [
+          "feature",
+          "label",
+          "baseline"
+        ],
+        "answer": 1,
+        "explanation": "label / target."
+      },
+      {
+        "id": "bdm-p2",
+        "type": "mcq",
+        "prompt": "Excellent on training data, poor on new data:",
+        "options": [
+          "underfitting",
+          "overfitting",
+          "clustering"
+        ],
+        "answer": 1,
+        "explanation": "That is overfitting."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "bdm-q1",
+        "type": "mcq",
+        "prompt": "Learning without labels, e.g. clustering:",
+        "options": [
+          "supervised",
+          "unsupervised",
+          "reinforced",
+          "labelled"
+        ],
+        "answer": 1,
+        "explanation": "No labels → unsupervised."
+      },
+      {
+        "id": "bdm-q2",
+        "type": "mcq",
+        "prompt": "We ___ the model on the training set.",
+        "options": [
+          "trained",
+          "teached",
+          "learned",
+          "formed"
+        ],
+        "answer": 0,
+        "explanation": "train a model."
+      },
+      {
+        "id": "bdm-q3",
+        "type": "gap",
+        "prompt": "We split the data into a training set and a ___ set.",
+        "accepted": [
+          "test",
+          "validation"
+        ],
+        "explanation": "training set vs test (or validation) set."
+      },
+      {
+        "id": "bdm-q4",
+        "type": "truefalse",
+        "prompt": "A baseline is a simple model used for comparison.",
+        "answer": true,
+        "explanation": "Always compare against a baseline."
+      },
+      {
+        "id": "bdm-q5",
+        "type": "mcq",
+        "prompt": "Splitting data into k parts and rotating the test part is…",
+        "options": [
+          "cross-validation",
+          "clustering",
+          "overfitting",
+          "labelling"
+        ],
+        "answer": 0,
+        "explanation": "k-fold cross-validation."
+      },
+      {
+        "id": "bdm-q6",
+        "type": "mcq",
+        "prompt": "Input variables of a model are…",
+        "options": [
+          "labels",
+          "features",
+          "outliers",
+          "targets"
+        ],
+        "answer": 1,
+        "explanation": "features = inputs."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "We learned the model.",
+        "right": "We trained the model.",
+        "why": "train a model."
+      },
+      {
+        "wrong": "The model is overfitted the data.",
+        "right": "The model overfits the data.",
+        "why": "Active verb."
+      }
+    ]
+  },
+  {
+    "id": "bd-g-passive-methods",
+    "unitId": "bd-u2",
+    "level": "B2",
+    "category": "grammar",
+    "skill": "grammar",
+    "version": 1,
+    "title": "Describing methods with the passive",
+    "minutes": 14,
+    "objective": "Write the Methods section of a report or thesis in clear, impersonal English.",
+    "sections": [
+      {
+        "heading": "Why the passive?",
+        "en": "In methods sections, the action matters more than the person: The data were collected… A model was trained… Use past simple passive for what was done.",
+        "fr": "En rédaction de mémoire de master : « Les données ont été collectées » = The data were collected.",
+        "examples": [
+          "The data were collected from 120 sensors between 2022 and 2024.",
+          "Missing values were imputed using the median.",
+          "The dataset was split into training (80%) and test (20%) sets."
+        ]
+      },
+      {
+        "heading": "Useful structures",
+        "en": "was / were + past participle · has been + pp (still relevant) · is + pp (general procedures). Add 'by' only if the agent matters. Linkers: first, then, subsequently, finally.",
+        "examples": [
+          "First, duplicates were removed. Subsequently, features were normalised.",
+          "This approach has been widely used in fraud detection."
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "bdp-v1",
+        "word": "impute",
+        "ipa": "/ɪmˈpjuːt/",
+        "pos": "verb",
+        "definition": "to replace missing values with estimates",
+        "fr": "imputer (valeurs manquantes)",
+        "example": "Missing ages were imputed.",
+        "context": "Data cleaning"
+      },
+      {
+        "id": "bdp-v2",
+        "word": "normalise",
+        "ipa": "/ˈnɔːməlaɪz/",
+        "pos": "verb",
+        "definition": "to rescale values to a standard range",
+        "fr": "normaliser",
+        "example": "Features were normalised to 0–1.",
+        "context": "Preprocessing"
+      },
+      {
+        "id": "bdp-v3",
+        "word": "subsequently",
+        "ipa": "/ˈsʌbsɪkwəntli/",
+        "pos": "adverb",
+        "definition": "after that (formal)",
+        "fr": "ensuite, par la suite",
+        "example": "The model was subsequently tested.",
+        "context": "Academic writing"
+      }
+    ],
+    "practice": [
+      {
+        "id": "bdp-p1",
+        "type": "mcq",
+        "prompt": "The data ___ from a public API.",
+        "options": [
+          "collected",
+          "were collected",
+          "was collecting"
+        ],
+        "answer": 1,
+        "explanation": "Passive: were collected."
+      },
+      {
+        "id": "bdp-p2",
+        "type": "gap",
+        "prompt": "Outliers ___ removed before training. (past passive, plural)",
+        "accepted": [
+          "were"
+        ],
+        "explanation": "Plural subject → were + past participle."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "bdp-q1",
+        "type": "mcq",
+        "prompt": "The dataset ___ into two parts.",
+        "options": [
+          "was split",
+          "was splitted",
+          "split itself",
+          "is splitting"
+        ],
+        "answer": 0,
+        "explanation": "split–split–split (irregular)."
+      },
+      {
+        "id": "bdp-q2",
+        "type": "mcq",
+        "prompt": "Which sentence suits a Methods section?",
+        "options": [
+          "I clean the data, then I train.",
+          "The data were cleaned and a model was trained.",
+          "We are cleaning data.",
+          "Data cleaning happening."
+        ],
+        "answer": 1,
+        "explanation": "Impersonal past passive."
+      },
+      {
+        "id": "bdp-q3",
+        "type": "gap",
+        "prompt": "Missing values were ___ using the median. (replaced by estimates)",
+        "accepted": [
+          "imputed"
+        ],
+        "explanation": "impute = fill missing values."
+      },
+      {
+        "id": "bdp-q4",
+        "type": "truefalse",
+        "prompt": "In methods, 'by + agent' is usually needed.",
+        "answer": false,
+        "explanation": "Only add 'by' when the agent matters."
+      },
+      {
+        "id": "bdp-q5",
+        "type": "mcq",
+        "prompt": "First, duplicates were removed. ___, features were normalised.",
+        "options": [
+          "Subsequently",
+          "Although",
+          "Despite",
+          "Whereas"
+        ],
+        "answer": 0,
+        "explanation": "Sequence linker: subsequently."
+      },
+      {
+        "id": "bdp-q6",
+        "type": "mcq",
+        "prompt": "This method ___ widely used since 2015.",
+        "options": [
+          "is",
+          "has been",
+          "was been",
+          "have been"
+        ],
+        "answer": 1,
+        "explanation": "Up to now → present perfect passive."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "The data was splitted.",
+        "right": "The data were split.",
+        "why": "split is irregular."
+      },
+      {
+        "wrong": "We have collected the data in 2023.",
+        "right": "The data were collected in 2023.",
+        "why": "Past date → past simple."
+      }
+    ]
+  },
+  {
+    "id": "bd-e-meetings",
+    "unitId": "bd-u3",
+    "level": "B2",
+    "category": "everyday",
+    "skill": "vocabulary",
+    "version": 1,
+    "title": "Working in a data team",
+    "minutes": 14,
+    "objective": "Give updates, explain delays and ask for help in stand-ups and sprint meetings.",
+    "sections": [
+      {
+        "heading": "Stand-up structure",
+        "en": "Yesterday I… · Today I'm going to… · I'm blocked by… / No blockers. Keep it under one minute.",
+        "examples": [
+          "Yesterday I fixed the ETL job. Today I'm going to test the new pipeline. No blockers.",
+          "I'm blocked by missing access to the data warehouse."
+        ]
+      },
+      {
+        "heading": "Agile vocabulary",
+        "en": "sprint · backlog · ticket · deadline · deliverable · blocker · to push back a deadline · to escalate an issue · ETA (estimated time of arrival).",
+        "fr": "« Reporter une échéance » = push back a deadline.",
+        "examples": [
+          "Can we push the release back to Friday?",
+          "What's the ETA on the dashboard?"
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "bdt-v1",
+        "word": "blocker",
+        "ipa": "/ˈblɒkə/",
+        "pos": "noun",
+        "definition": "a problem that stops your work",
+        "fr": "point bloquant",
+        "example": "Any blockers?",
+        "context": "Agile"
+      },
+      {
+        "id": "bdt-v2",
+        "word": "backlog",
+        "ipa": "/ˈbæklɒɡ/",
+        "pos": "noun",
+        "definition": "the list of tasks still to do",
+        "fr": "carnet de tâches",
+        "example": "Add it to the backlog.",
+        "context": "Agile"
+      },
+      {
+        "id": "bdt-v3",
+        "word": "deliverable",
+        "ipa": "/dɪˈlɪvərəbl/",
+        "pos": "noun",
+        "definition": "a result you must hand in",
+        "fr": "livrable",
+        "example": "The main deliverable is a dashboard.",
+        "context": "Projects"
+      },
+      {
+        "id": "bdt-v4",
+        "word": "escalate",
+        "ipa": "/ˈeskəleɪt/",
+        "pos": "verb",
+        "definition": "to report a problem to a higher level",
+        "fr": "faire remonter",
+        "example": "I'll escalate the access issue.",
+        "context": "Teamwork"
+      }
+    ],
+    "practice": [
+      {
+        "id": "bdt-p1",
+        "type": "mcq",
+        "prompt": "A problem stopping your work is a…",
+        "options": [
+          "backlog",
+          "blocker",
+          "sprint"
+        ],
+        "answer": 1,
+        "explanation": "A blocker is a problem that stops your work."
+      },
+      {
+        "id": "bdt-p2",
+        "type": "mcq",
+        "prompt": "Move a deadline later = ___ it back",
+        "options": [
+          "push",
+          "put",
+          "take"
+        ],
+        "answer": 0,
+        "explanation": "push back a deadline."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "bdt-q1",
+        "type": "mcq",
+        "prompt": "The list of tasks to do later:",
+        "options": [
+          "backlog",
+          "deliverable",
+          "standup",
+          "ETA"
+        ],
+        "answer": 0,
+        "explanation": "The backlog is the list of tasks still to do."
+      },
+      {
+        "id": "bdt-q2",
+        "type": "gap",
+        "prompt": "What's the ___ on the report? (estimated time of arrival, 3 letters)",
+        "accepted": [
+          "eta"
+        ],
+        "explanation": "ETA = when it will be ready."
+      },
+      {
+        "id": "bdt-q3",
+        "type": "truefalse",
+        "prompt": "A stand-up update should take about ten minutes per person.",
+        "answer": false,
+        "explanation": "Keep it short: about one minute."
+      },
+      {
+        "id": "bdt-q4",
+        "type": "mcq",
+        "prompt": "Report an issue to a manager:",
+        "options": [
+          "escalate",
+          "push back",
+          "deliver",
+          "backlog"
+        ],
+        "answer": 0,
+        "explanation": "Escalate = report a problem to a higher level."
+      },
+      {
+        "id": "bdt-q5",
+        "type": "mcq",
+        "prompt": "Best stand-up opening:",
+        "options": [
+          "Yesterday I finished the data cleaning.",
+          "I was doing many things.",
+          "Nothing to say.",
+          "It's complicated."
+        ],
+        "answer": 0,
+        "explanation": "Clear and specific."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "I have a blocking.",
+        "right": "I have a blocker. / I'm blocked by…",
+        "why": "Use blocker."
+      },
+      {
+        "wrong": "Delay the deadline after.",
+        "right": "Push back the deadline.",
+        "why": "Natural expression."
+      }
+    ]
+  },
+  {
+    "id": "bd-e-explain-code",
+    "unitId": "bd-u3",
+    "level": "B2",
+    "category": "everyday",
+    "skill": "vocabulary",
+    "version": 1,
+    "title": "Explaining code and queries in English",
+    "minutes": 14,
+    "objective": "Describe what SQL queries and Python scripts do, clearly and in order.",
+    "sections": [
+      {
+        "heading": "Describing SQL",
+        "en": "This query selects… from… · It filters rows where… · It joins table A with table B on… · It groups by… and counts… · It orders the results by… in descending order.",
+        "examples": [
+          "This query selects the customer ID and total spend from the orders table.",
+          "It joins orders with customers on customer_id and groups the results by country."
+        ]
+      },
+      {
+        "heading": "Describing Python",
+        "en": "The script loads the CSV into a DataFrame, drops null values, creates a new column, and plots a histogram. · This function takes a list and returns… · The loop iterates over… · It raises an error if…",
+        "fr": "Verbes clés : load, parse, drop, merge, iterate, return, raise.",
+        "examples": [
+          "The function takes a date string and returns the day of the week.",
+          "The loop iterates over every file in the folder."
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "bdc-v1",
+        "word": "query",
+        "ipa": "/ˈkwɪəri/",
+        "pos": "noun / verb",
+        "definition": "a request for data from a database",
+        "fr": "requête",
+        "example": "Run this query on the warehouse.",
+        "context": "SQL"
+      },
+      {
+        "id": "bdc-v2",
+        "word": "iterate",
+        "ipa": "/ˈɪtəreɪt/",
+        "pos": "verb",
+        "definition": "to repeat over each item",
+        "fr": "itérer, parcourir",
+        "example": "We iterate over the rows.",
+        "context": "Python"
+      },
+      {
+        "id": "bdc-v3",
+        "word": "return",
+        "ipa": "/rɪˈtɜːn/",
+        "pos": "verb",
+        "definition": "to give back a value (function)",
+        "fr": "renvoyer, retourner",
+        "example": "The function returns a list.",
+        "context": "Python"
+      }
+    ],
+    "practice": [
+      {
+        "id": "bdc-p1",
+        "type": "mcq",
+        "prompt": "\"WHERE country = 'TG'\" means the query ___ rows.",
+        "options": [
+          "joins",
+          "filters",
+          "groups"
+        ],
+        "answer": 1,
+        "explanation": "WHERE filters rows."
+      },
+      {
+        "id": "bdc-p2",
+        "type": "mcq",
+        "prompt": "A function gives back a value: it ___ it.",
+        "options": [
+          "returns",
+          "raises",
+          "loads"
+        ],
+        "answer": 0,
+        "explanation": "return a value."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "bdc-q1",
+        "type": "mcq",
+        "prompt": "ORDER BY total DESC orders the results in ___ order.",
+        "options": [
+          "ascending",
+          "descending",
+          "random",
+          "grouped"
+        ],
+        "answer": 1,
+        "explanation": "DESC = descending."
+      },
+      {
+        "id": "bdc-q2",
+        "type": "mcq",
+        "prompt": "Combining two tables on a common key:",
+        "options": [
+          "join",
+          "drop",
+          "iterate",
+          "plot"
+        ],
+        "answer": 0,
+        "explanation": "A JOIN combines two tables on a common key."
+      },
+      {
+        "id": "bdc-q3",
+        "type": "gap",
+        "prompt": "The loop ___ over every row. (repeats for each item)",
+        "accepted": [
+          "iterates"
+        ],
+        "explanation": "iterate over."
+      },
+      {
+        "id": "bdc-q4",
+        "type": "truefalse",
+        "prompt": "\"GROUP BY country\" aggregates rows per country.",
+        "answer": true,
+        "explanation": "Grouping before COUNT/SUM."
+      },
+      {
+        "id": "bdc-q5",
+        "type": "mcq",
+        "prompt": "\"df.dropna()\" ___ rows with missing values.",
+        "options": [
+          "drops",
+          "adds",
+          "joins",
+          "orders"
+        ],
+        "answer": 0,
+        "explanation": "drop rows with nulls."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "The query do a join.",
+        "right": "The query performs a join / joins the tables.",
+        "why": "Third person -s; precise verb."
+      },
+      {
+        "wrong": "The function gives back a list.",
+        "right": "The function returns a list.",
+        "why": "Technical verb: return."
+      }
+    ]
+  },
+  {
+    "id": "bd-v-papers",
+    "unitId": "bd-u4",
+    "level": "B2",
+    "category": "vocabulary",
+    "skill": "vocabulary",
+    "version": 1,
+    "title": "Reading research papers",
+    "minutes": 16,
+    "objective": "Navigate a data science paper fast: abstract, method, results, limitations.",
+    "sections": [
+      {
+        "heading": "Structure of a paper",
+        "en": "Abstract (summary) · Introduction (problem, gap) · Related work · Methodology · Results / Findings · Discussion · Limitations · Conclusion · References.",
+        "fr": "Astuce : lisez abstract → figures → conclusion avant de tout lire.",
+        "examples": [
+          "The abstract states the main contribution in one sentence.",
+          "The authors acknowledge several limitations."
+        ]
+      },
+      {
+        "heading": "Typical phrases",
+        "en": "This paper proposes… · We introduce a novel approach to… · Our results outperform the state of the art… · To the best of our knowledge… · Future work will address…",
+        "examples": [
+          "This paper proposes a scalable method for anomaly detection.",
+          "Our model outperforms the baseline on three benchmarks."
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "bdr-v1",
+        "word": "abstract",
+        "ipa": "/ˈæbstrækt/",
+        "pos": "noun",
+        "definition": "a short summary at the start of a paper",
+        "fr": "résumé (d'article)",
+        "example": "Read the abstract first.",
+        "context": "Research"
+      },
+      {
+        "id": "bdr-v2",
+        "word": "outperform",
+        "ipa": "/ˌaʊtpəˈfɔːm/",
+        "pos": "verb",
+        "definition": "to do better than",
+        "fr": "surpasser",
+        "example": "It outperforms previous models.",
+        "context": "Research"
+      },
+      {
+        "id": "bdr-v3",
+        "word": "state of the art",
+        "ipa": "/steɪt əv ði ɑːt/",
+        "pos": "noun",
+        "definition": "the best current methods",
+        "fr": "état de l'art",
+        "example": "It beats the state of the art.",
+        "context": "Research"
+      },
+      {
+        "id": "bdr-v4",
+        "word": "benchmark",
+        "ipa": "/ˈbentʃmɑːk/",
+        "pos": "noun",
+        "definition": "a standard dataset or test used for comparison",
+        "fr": "jeu de référence",
+        "example": "We evaluated on two benchmarks.",
+        "context": "Evaluation"
+      }
+    ],
+    "practice": [
+      {
+        "id": "bdr-p1",
+        "type": "mcq",
+        "prompt": "The short summary at the beginning:",
+        "options": [
+          "abstract",
+          "appendix",
+          "reference"
+        ],
+        "answer": 0,
+        "explanation": "The abstract is the short summary at the start of a paper."
+      },
+      {
+        "id": "bdr-p2",
+        "type": "mcq",
+        "prompt": "To do better than = ___",
+        "options": [
+          "outperform",
+          "underperform",
+          "perform out"
+        ],
+        "answer": 0,
+        "explanation": "Outperform = do better than (no \"than\" after it)."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "bdr-q1",
+        "type": "mcq",
+        "prompt": "Where do authors describe how they did the study?",
+        "options": [
+          "Methodology",
+          "Abstract",
+          "References",
+          "Acknowledgements"
+        ],
+        "answer": 0,
+        "explanation": "Methodology / Methods."
+      },
+      {
+        "id": "bdr-q2",
+        "type": "gap",
+        "prompt": "Our method outperforms the state of the ___.",
+        "accepted": [
+          "art"
+        ],
+        "explanation": "the state of the art."
+      },
+      {
+        "id": "bdr-q3",
+        "type": "truefalse",
+        "prompt": "The Limitations section shows what the study could not do well.",
+        "answer": true,
+        "explanation": "Honest reporting of weaknesses."
+      },
+      {
+        "id": "bdr-q4",
+        "type": "mcq",
+        "prompt": "A standard dataset to compare models:",
+        "options": [
+          "benchmark",
+          "baseline",
+          "abstract",
+          "variable"
+        ],
+        "answer": 0,
+        "explanation": "A benchmark is a standard dataset used to compare models."
+      },
+      {
+        "id": "bdr-q5",
+        "type": "mcq",
+        "prompt": "\"To the best of our knowledge\" introduces…",
+        "options": [
+          "a cautious claim of novelty",
+          "a definition",
+          "a reference",
+          "a result table"
+        ],
+        "answer": 0,
+        "explanation": "Cautious claim that nobody did it before."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "The resume of the paper",
+        "right": "The abstract of the paper",
+        "why": "False friend."
+      },
+      {
+        "wrong": "It outperforms than X.",
+        "right": "It outperforms X.",
+        "why": "No 'than'."
+      }
+    ]
+  },
+  {
+    "id": "bd-e-insights",
+    "unitId": "bd-u4",
+    "level": "B2",
+    "category": "everyday",
+    "skill": "vocabulary",
+    "version": 1,
+    "title": "Presenting data insights",
+    "minutes": 16,
+    "objective": "Turn analysis into a clear story with charts, insights and recommendations.",
+    "sections": [
+      {
+        "heading": "Describing a chart",
+        "en": "This chart shows… · On the x-axis we have…, on the y-axis… · As you can see, … peaked in… · There is a clear upward trend…",
+        "examples": [
+          "This bar chart shows monthly active users by country.",
+          "As you can see, usage peaked in March and then levelled off."
+        ]
+      },
+      {
+        "heading": "From insight to recommendation",
+        "en": "The key insight is that… · This suggests that… · Based on these findings, we recommend… · The next step would be to…",
+        "fr": "Structure gagnante : contexte → insight → recommandation → prochaine étape.",
+        "examples": [
+          "The key insight is that 70% of churn happens in the first month.",
+          "Based on these findings, we recommend an onboarding email campaign."
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "bdi-v1",
+        "word": "insight",
+        "ipa": "/ˈɪnsaɪt/",
+        "pos": "noun",
+        "definition": "a useful understanding from data",
+        "fr": "enseignement, constat clé",
+        "example": "What's the main insight?",
+        "context": "Analytics"
+      },
+      {
+        "id": "bdi-v2",
+        "word": "trend",
+        "ipa": "/trend/",
+        "pos": "noun",
+        "definition": "the general direction of change",
+        "fr": "tendance",
+        "example": "There's a downward trend.",
+        "context": "Charts"
+      },
+      {
+        "id": "bdi-v3",
+        "word": "level off",
+        "ipa": "/ˈlevl ɒf/",
+        "pos": "phrasal verb",
+        "definition": "to stop rising or falling and stay stable",
+        "fr": "se stabiliser",
+        "example": "Sales levelled off in June.",
+        "context": "Charts"
+      }
+    ],
+    "practice": [
+      {
+        "id": "bdi-p1",
+        "type": "mcq",
+        "prompt": "Stopped rising and stayed stable:",
+        "options": [
+          "levelled off",
+          "peaked",
+          "dropped"
+        ],
+        "answer": 0,
+        "explanation": "level off = stabilise."
+      },
+      {
+        "id": "bdi-p2",
+        "type": "mcq",
+        "prompt": "Introduce a recommendation:",
+        "options": [
+          "Based on these findings, we recommend…",
+          "The chart is blue.",
+          "Data is big."
+        ],
+        "answer": 0,
+        "explanation": "Recommendation phrase."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "bdi-q1",
+        "type": "mcq",
+        "prompt": "\"This chart ___ monthly revenue.\"",
+        "options": [
+          "shows",
+          "is showing up",
+          "says",
+          "tells"
+        ],
+        "answer": 0,
+        "explanation": "This chart shows…"
+      },
+      {
+        "id": "bdi-q2",
+        "type": "mcq",
+        "prompt": "The highest point: revenue ___ in March.",
+        "options": [
+          "peaked",
+          "levelled",
+          "dropped",
+          "trended"
+        ],
+        "answer": 0,
+        "explanation": "peak = reach the highest point."
+      },
+      {
+        "id": "bdi-q3",
+        "type": "gap",
+        "prompt": "The key ___ is that most users leave in week one. (useful understanding)",
+        "accepted": [
+          "insight"
+        ],
+        "explanation": "An insight is a useful understanding drawn from data."
+      },
+      {
+        "id": "bdi-q4",
+        "type": "truefalse",
+        "prompt": "A good data presentation ends with a recommendation or next step.",
+        "answer": true,
+        "explanation": "Insight → action."
+      },
+      {
+        "id": "bdi-q5",
+        "type": "mcq",
+        "prompt": "\"There is a clear upward ___.\"",
+        "options": [
+          "trend",
+          "trending",
+          "trendy",
+          "tendency up"
+        ],
+        "answer": 0,
+        "explanation": "an upward trend."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "The graphic shows…",
+        "right": "The chart / graph shows…",
+        "why": "graphic = image/design."
+      },
+      {
+        "wrong": "We recommend to launch…",
+        "right": "We recommend launching… / that we launch…",
+        "why": "recommend + -ing or that."
+      }
+    ]
+  }
+]

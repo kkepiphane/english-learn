@@ -17,6 +17,8 @@ export interface Profile {
   sound?: boolean
   /** The learner's reason to learn (dream, destination, date, reminder). */
   why?: import('../lib/goals').Why
+  /** Specialty courses turned on by the learner (e.g. 'bigdata' for the Master Big Data English track). */
+  tracks?: string[]
   createdAt: number
   updatedAt: number
 }

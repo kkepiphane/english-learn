@@ -570,5 +570,141 @@
       "b1-g-comparison-adv",
       "b1-v-lifestyle"
     ]
+  },
+  {
+    "id": "bd-u1",
+    "level": "B2",
+    "track": "bigdata",
+    "order": 1,
+    "title": "Data fundamentals",
+    "description": "Datasets, the 5 Vs and statistics.",
+    "lessonIds": [
+      "bd-v-data-basics",
+      "bd-v-stats"
+    ]
+  },
+  {
+    "id": "bd-u2",
+    "level": "B2",
+    "track": "bigdata",
+    "order": 2,
+    "title": "Machine learning",
+    "description": "Training models and writing methods.",
+    "lessonIds": [
+      "bd-v-ml",
+      "bd-g-passive-methods"
+    ]
+  },
+  {
+    "id": "bd-u3",
+    "level": "B2",
+    "track": "bigdata",
+    "order": 3,
+    "title": "In the data team",
+    "description": "Stand-ups and explaining code.",
+    "lessonIds": [
+      "bd-e-meetings",
+      "bd-e-explain-code"
+    ]
+  },
+  {
+    "id": "bd-u4",
+    "level": "B2",
+    "track": "bigdata",
+    "order": 4,
+    "title": "Research and storytelling",
+    "description": "Papers and presenting insights.",
+    "lessonIds": [
+      "bd-v-papers",
+      "bd-e-insights"
+    ]
+  },
+  {
+    "id": "b2-u9",
+    "level": "B2",
+    "order": 9,
+    "title": "Wishes and work talk",
+    "description": "Wishes, regrets and phrasal verbs for work.",
+    "lessonIds": [
+      "b2-g-wish",
+      "b2-v-phrasal-work"
+    ]
+  },
+  {
+    "id": "b2-u10",
+    "level": "B2",
+    "order": 10,
+    "title": "Patterns and the planet",
+    "description": "Verb patterns and climate vocabulary.",
+    "lessonIds": [
+      "b2-g-verb-patterns",
+      "b2-v-climate"
+    ]
+  },
+  {
+    "id": "b2-u11",
+    "level": "B2",
+    "order": 11,
+    "title": "Future and technology",
+    "description": "Probability and tech in society.",
+    "lessonIds": [
+      "b2-g-likelihood",
+      "b2-v-technology"
+    ]
+  },
+  {
+    "id": "b2-u12",
+    "level": "B2",
+    "order": 12,
+    "title": "Real-life English",
+    "description": "Formal emails and everyday idioms.",
+    "lessonIds": [
+      "b2-e-formal-email",
+      "b2-v-idioms"
+    ]
+  },
+  {
+    "id": "c1-u9",
+    "level": "C1",
+    "order": 9,
+    "title": "Business English",
+    "description": "Advanced passives and the economy.",
+    "lessonIds": [
+      "c1-g-passive-adv",
+      "c1-v-economy"
+    ]
+  },
+  {
+    "id": "c1-u10",
+    "level": "C1",
+    "order": 10,
+    "title": "Persuasive writing",
+    "description": "Emphasis and reporting verbs.",
+    "lessonIds": [
+      "c1-g-emphasis",
+      "c1-v-reporting-verbs"
+    ]
+  },
+  {
+    "id": "c1-u11",
+    "level": "C1",
+    "order": 11,
+    "title": "Policy and nuance",
+    "description": "Nuanced modals and government vocabulary.",
+    "lessonIds": [
+      "c1-g-modals-nuance",
+      "c1-v-politics"
+    ]
+  },
+  {
+    "id": "c1-u12",
+    "level": "C1",
+    "order": 12,
+    "title": "Professional writing",
+    "description": "Reports and figurative language.",
+    "lessonIds": [
+      "c1-e-reports",
+      "c1-v-figurative"
+    ]
   }
 ]

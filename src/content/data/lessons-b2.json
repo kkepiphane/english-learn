@@ -1394,7 +1394,7 @@
           "giving"
         ],
         "answer": 1,
-        "explanation": "do research."
+        "explanation": "We say \"do research\", not \"make research\"."
       }
     ],
     "quiz": [
@@ -2574,7 +2574,7 @@
           "unwrite"
         ],
         "answer": 1,
-        "explanation": "re- = again."
+        "explanation": "The prefix re- means \"again\": rewrite = write again."
       },
       {
         "id": "b2wf-q4",
@@ -2887,7 +2887,7 @@
           "go wrong"
         ],
         "answer": 0,
-        "explanation": "go viral."
+        "explanation": "go viral = spread very fast online."
       },
       {
         "id": "b2me-q5",
@@ -3223,6 +3223,1252 @@
         "wrong": "a sharply increase",
         "right": "a sharp increase",
         "why": "Adjective before a noun."
+      }
+    ]
+  },
+  {
+    "id": "b2-g-wish",
+    "unitId": "b2-u9",
+    "level": "B2",
+    "category": "grammar",
+    "skill": "grammar",
+    "version": 1,
+    "title": "wish, if only, would rather",
+    "minutes": 14,
+    "objective": "Express regrets, wishes and preferences about the present and the past.",
+    "sections": [
+      {
+        "heading": "Present and past wishes",
+        "en": "wish + past simple = a present situation you want to be different. wish + past perfect = a past regret. wish + would = annoyance about someone's behaviour.",
+        "fr": "« J'aimerais que tu arrêtes » = I wish you would stop.",
+        "table": [
+          [
+            "Form",
+            "Meaning",
+            "Example"
+          ],
+          [
+            "wish + past simple",
+            "present",
+            "I wish I had more time."
+          ],
+          [
+            "wish + past perfect",
+            "past regret",
+            "I wish I had studied harder."
+          ],
+          [
+            "wish + would",
+            "annoyance",
+            "I wish you would stop interrupting."
+          ]
+        ]
+      },
+      {
+        "heading": "If only / would rather",
+        "en": "If only = a stronger wish. would rather + base verb (my preference); would rather + someone + past (preference about others).",
+        "examples": [
+          "If only I knew the answer!",
+          "I'd rather work from home.",
+          "I'd rather you didn't call after 10."
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "b2w-v1",
+        "word": "regret",
+        "ipa": "/rɪˈɡret/",
+        "pos": "noun / verb",
+        "definition": "a feeling of sadness about something you did or didn't do",
+        "fr": "regret",
+        "example": "My only regret is not travelling more.",
+        "context": "Feelings"
+      },
+      {
+        "id": "b2w-v2",
+        "word": "would rather",
+        "ipa": "/wʊd ˈrɑːðə/",
+        "pos": "phrase",
+        "definition": "would prefer",
+        "fr": "préférer",
+        "example": "I'd rather stay in.",
+        "context": "Preferences"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2w-p1",
+        "type": "mcq",
+        "prompt": "I wish I ___ taller. (now)",
+        "options": [
+          "am",
+          "were",
+          "had been"
+        ],
+        "answer": 1,
+        "explanation": "Present wish → past form (were)."
+      },
+      {
+        "id": "b2w-p2",
+        "type": "mcq",
+        "prompt": "I wish I ___ that exam last year.",
+        "options": [
+          "passed",
+          "had passed",
+          "would pass"
+        ],
+        "answer": 1,
+        "explanation": "Past regret → past perfect."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "b2w-q1",
+        "type": "mcq",
+        "prompt": "I wish you ___ making that noise! (annoyance)",
+        "options": [
+          "stopped",
+          "would stop",
+          "had stopped",
+          "stop"
+        ],
+        "answer": 1,
+        "explanation": "Annoyance → wish + would."
+      },
+      {
+        "id": "b2w-q2",
+        "type": "gap",
+        "prompt": "If only I ___ (know) her number now!",
+        "accepted": [
+          "knew"
+        ],
+        "explanation": "Present wish → past simple."
+      },
+      {
+        "id": "b2w-q3",
+        "type": "mcq",
+        "prompt": "I'd rather you ___ smoke inside.",
+        "options": [
+          "don't",
+          "didn't",
+          "won't",
+          "not"
+        ],
+        "answer": 1,
+        "explanation": "would rather + someone + past."
+      },
+      {
+        "id": "b2w-q4",
+        "type": "truefalse",
+        "prompt": "\"I wish I would be rich\" is the correct form for a present wish.",
+        "answer": false,
+        "explanation": "Use the past: I wish I were rich."
+      },
+      {
+        "id": "b2w-q5",
+        "type": "mcq",
+        "prompt": "I'd rather ___ by train.",
+        "options": [
+          "travel",
+          "to travel",
+          "travelling",
+          "travelled"
+        ],
+        "answer": 0,
+        "explanation": "would rather + base verb."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "I wish I would have more time.",
+        "right": "I wish I had more time.",
+        "why": "Present wish → past simple."
+      },
+      {
+        "wrong": "I'd rather to stay.",
+        "right": "I'd rather stay.",
+        "why": "No 'to' after would rather."
+      }
+    ]
+  },
+  {
+    "id": "b2-v-phrasal-work",
+    "unitId": "b2-u9",
+    "level": "B2",
+    "category": "vocabulary",
+    "skill": "vocabulary",
+    "version": 1,
+    "title": "Phrasal verbs for work and study",
+    "minutes": 14,
+    "objective": "Use the phrasal verbs that appear in meetings, emails and lectures.",
+    "sections": [
+      {
+        "heading": "Key phrasal verbs",
+        "en": "bring up (mention) · figure out (understand/solve) · point out (draw attention) · rule out (exclude) · put off (postpone) · take over (take control) · follow up (on) (continue later) · go over (review).",
+        "fr": "Très fréquents à l'oral et dans les mails professionnels — plus naturels que leurs équivalents latins.",
+        "examples": [
+          "Can we go over the figures before the meeting?",
+          "She pointed out an error in the report.",
+          "We can't rule out a delay."
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "b2pw-v1",
+        "word": "figure out",
+        "ipa": "/ˈfɪɡər aʊt/",
+        "pos": "phrasal verb",
+        "definition": "to understand or solve",
+        "fr": "comprendre, trouver",
+        "example": "I can't figure out this bug.",
+        "context": "Problem solving"
+      },
+      {
+        "id": "b2pw-v2",
+        "word": "rule out",
+        "ipa": "/ruːl aʊt/",
+        "pos": "phrasal verb",
+        "definition": "to decide something is not possible",
+        "fr": "exclure",
+        "example": "We can't rule out that option.",
+        "context": "Decisions"
+      },
+      {
+        "id": "b2pw-v3",
+        "word": "go over",
+        "ipa": "/ɡəʊ ˈəʊvə/",
+        "pos": "phrasal verb",
+        "definition": "to examine or review",
+        "fr": "passer en revue, revoir",
+        "example": "Let's go over your essay.",
+        "context": "Study"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2pw-p1",
+        "type": "mcq",
+        "prompt": "Mention a topic = ___ it up",
+        "options": [
+          "bring",
+          "put",
+          "rule"
+        ],
+        "answer": 0,
+        "explanation": "bring up = mention."
+      },
+      {
+        "id": "b2pw-p2",
+        "type": "mcq",
+        "prompt": "Postpone = ___ off",
+        "options": [
+          "put",
+          "take",
+          "go"
+        ],
+        "answer": 0,
+        "explanation": "put off = postpone."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "b2pw-q1",
+        "type": "mcq",
+        "prompt": "Exclude a possibility = ___ it out",
+        "options": [
+          "rule",
+          "point",
+          "figure",
+          "take"
+        ],
+        "answer": 0,
+        "explanation": "rule out = decide that something is not possible."
+      },
+      {
+        "id": "b2pw-q2",
+        "type": "gap",
+        "prompt": "I'll follow ___ on this tomorrow by email.",
+        "accepted": [
+          "up"
+        ],
+        "explanation": "follow up on something."
+      },
+      {
+        "id": "b2pw-q3",
+        "type": "truefalse",
+        "prompt": "\"Take over\" means to take control of something.",
+        "answer": true,
+        "explanation": "take over a company / a project."
+      },
+      {
+        "id": "b2pw-q4",
+        "type": "mcq",
+        "prompt": "She ___ out that the deadline was wrong.",
+        "options": [
+          "pointed",
+          "figured",
+          "brought",
+          "ruled"
+        ],
+        "answer": 0,
+        "explanation": "point out = draw attention to."
+      },
+      {
+        "id": "b2pw-q5",
+        "type": "mcq",
+        "prompt": "Let's ___ over the plan once more.",
+        "options": [
+          "go",
+          "put",
+          "bring",
+          "take"
+        ],
+        "answer": 0,
+        "explanation": "go over = review."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "Can you explain me how to figure it?",
+        "right": "Can you help me figure it out?",
+        "why": "figure out needs out."
+      },
+      {
+        "wrong": "We postponed off the meeting.",
+        "right": "We put off the meeting.",
+        "why": "put off = postpone."
+      }
+    ]
+  },
+  {
+    "id": "b2-g-verb-patterns",
+    "unitId": "b2-u10",
+    "level": "B2",
+    "category": "grammar",
+    "skill": "grammar",
+    "version": 1,
+    "title": "remember, stop, try: -ing or to?",
+    "minutes": 14,
+    "objective": "Choose -ing or to-infinitive when the meaning changes.",
+    "sections": [
+      {
+        "heading": "Meaning changes",
+        "en": "Some verbs change meaning with -ing or to.",
+        "fr": "« regret to inform » est formel (annonce une mauvaise nouvelle).",
+        "examples": [
+          "I remember meeting her in 2019.",
+          "Remember to submit the form.",
+          "Try restarting your laptop.",
+          "I tried to call, but nobody answered."
+        ],
+        "table": [
+          [
+            "Verb",
+            "+ -ing",
+            "+ to"
+          ],
+          [
+            "remember",
+            "memory of the past",
+            "don't forget (future)"
+          ],
+          [
+            "stop",
+            "end an activity",
+            "stop in order to do"
+          ],
+          [
+            "try",
+            "experiment",
+            "make an effort"
+          ],
+          [
+            "regret",
+            "be sorry about the past",
+            "be sorry to announce"
+          ],
+          [
+            "go on",
+            "continue the same thing",
+            "move to a new activity"
+          ]
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "b2vp-v1",
+        "word": "go on",
+        "ipa": "/ɡəʊ ɒn/",
+        "pos": "phrasal verb",
+        "definition": "to continue",
+        "fr": "continuer",
+        "example": "He went on talking for an hour.",
+        "context": "Verb patterns"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2vp-p1",
+        "type": "mcq",
+        "prompt": "I'll never forget ___ the Eiffel Tower.",
+        "options": [
+          "to see",
+          "seeing",
+          "see"
+        ],
+        "answer": 1,
+        "explanation": "Memory of the past → -ing."
+      },
+      {
+        "id": "b2vp-p2",
+        "type": "mcq",
+        "prompt": "We stopped ___ coffee on the way. (in order to)",
+        "options": [
+          "buying",
+          "to buy",
+          "buy"
+        ],
+        "answer": 1,
+        "explanation": "Purpose → stop + to."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "b2vp-q1",
+        "type": "mcq",
+        "prompt": "I regret ___ you that your application was unsuccessful.",
+        "options": [
+          "telling",
+          "to tell",
+          "tell",
+          "told"
+        ],
+        "answer": 1,
+        "explanation": "Announcing bad news → regret to."
+      },
+      {
+        "id": "b2vp-q2",
+        "type": "mcq",
+        "prompt": "If the app freezes, try ___ it.",
+        "options": [
+          "to restart",
+          "restarting",
+          "restart",
+          "restarted"
+        ],
+        "answer": 1,
+        "explanation": "Experiment → try + -ing."
+      },
+      {
+        "id": "b2vp-q3",
+        "type": "gap",
+        "prompt": "Please remember ___ (lock) the door when you leave.",
+        "accepted": [
+          "to lock"
+        ],
+        "explanation": "Future duty → remember to."
+      },
+      {
+        "id": "b2vp-q4",
+        "type": "truefalse",
+        "prompt": "\"He stopped smoking\" means he no longer smokes.",
+        "answer": true,
+        "explanation": "stop + -ing = end the activity."
+      },
+      {
+        "id": "b2vp-q5",
+        "type": "mcq",
+        "prompt": "After the intro, she went on ___ the results. (new activity)",
+        "options": [
+          "to present",
+          "presenting",
+          "present",
+          "presents"
+        ],
+        "answer": 0,
+        "explanation": "Moving to a new activity → go on to."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "I remember to meet him last year.",
+        "right": "I remember meeting him last year.",
+        "why": "Memory → -ing."
+      },
+      {
+        "wrong": "I stopped to smoke. (= quit)",
+        "right": "I stopped smoking.",
+        "why": "Quit → -ing."
+      }
+    ]
+  },
+  {
+    "id": "b2-v-climate",
+    "unitId": "b2-u10",
+    "level": "B2",
+    "category": "vocabulary",
+    "skill": "vocabulary",
+    "version": 1,
+    "title": "Climate and sustainability",
+    "minutes": 14,
+    "objective": "Discuss climate change and solutions in essays and discussions.",
+    "sections": [
+      {
+        "heading": "Causes and effects",
+        "en": "greenhouse gases · carbon emissions · fossil fuels · global warming · rising sea levels · extreme weather · drought · deforestation.",
+        "examples": [
+          "Burning fossil fuels releases carbon emissions.",
+          "Coastal cities face rising sea levels."
+        ]
+      },
+      {
+        "heading": "Solutions",
+        "en": "renewable energy · reduce one's carbon footprint · recycle · carbon neutral · sustainable · adapt to · mitigate.",
+        "fr": "mitigate = réduire les causes ; adapt = s'adapter aux effets.",
+        "examples": [
+          "Governments must invest in renewable energy.",
+          "Planting trees helps mitigate climate change."
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "b2cl-v1",
+        "word": "emissions",
+        "ipa": "/ɪˈmɪʃnz/",
+        "pos": "noun",
+        "definition": "gases sent into the air",
+        "fr": "émissions",
+        "example": "Carbon emissions rose by 2%.",
+        "context": "Climate"
+      },
+      {
+        "id": "b2cl-v2",
+        "word": "sustainable",
+        "ipa": "/səˈsteɪnəbl/",
+        "pos": "adjective",
+        "definition": "able to continue without harming the environment",
+        "fr": "durable",
+        "example": "Sustainable farming protects soil.",
+        "context": "Solutions"
+      },
+      {
+        "id": "b2cl-v3",
+        "word": "mitigate",
+        "ipa": "/ˈmɪtɪɡeɪt/",
+        "pos": "verb",
+        "definition": "to make something less harmful",
+        "fr": "atténuer",
+        "example": "Policies aim to mitigate warming.",
+        "context": "Solutions"
+      },
+      {
+        "id": "b2cl-v4",
+        "word": "drought",
+        "ipa": "/draʊt/",
+        "pos": "noun",
+        "definition": "a long period without rain",
+        "fr": "sécheresse",
+        "example": "The drought destroyed the harvest.",
+        "context": "Effects"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2cl-p1",
+        "type": "mcq",
+        "prompt": "A long period without rain:",
+        "options": [
+          "flood",
+          "drought",
+          "storm"
+        ],
+        "answer": 1,
+        "explanation": "A drought is a long period without rain."
+      },
+      {
+        "id": "b2cl-p2",
+        "type": "mcq",
+        "prompt": "Energy from sun and wind is ___ energy.",
+        "options": [
+          "fossil",
+          "renewable",
+          "nuclear"
+        ],
+        "answer": 1,
+        "explanation": "renewable energy."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "b2cl-q1",
+        "type": "mcq",
+        "prompt": "Coal, oil and gas are…",
+        "options": [
+          "fossil fuels",
+          "renewables",
+          "emissions",
+          "carbon sinks"
+        ],
+        "answer": 0,
+        "explanation": "fossil fuels."
+      },
+      {
+        "id": "b2cl-q2",
+        "type": "gap",
+        "prompt": "We must reduce our carbon ___. (the CO2 we cause)",
+        "accepted": [
+          "footprint"
+        ],
+        "explanation": "carbon footprint."
+      },
+      {
+        "id": "b2cl-q3",
+        "type": "truefalse",
+        "prompt": "To mitigate climate change means to make it less severe.",
+        "answer": true,
+        "explanation": "mitigate = reduce the harm."
+      },
+      {
+        "id": "b2cl-q4",
+        "type": "mcq",
+        "prompt": "Cutting down forests:",
+        "options": [
+          "deforestation",
+          "drought",
+          "recycling",
+          "emission"
+        ],
+        "answer": 0,
+        "explanation": "deforestation."
+      },
+      {
+        "id": "b2cl-q5",
+        "type": "mcq",
+        "prompt": "A company that removes as much CO2 as it emits is ___.",
+        "options": [
+          "carbon neutral",
+          "carbon free",
+          "carbonated",
+          "fossil"
+        ],
+        "answer": 0,
+        "explanation": "carbon neutral."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "durable development",
+        "right": "sustainable development",
+        "why": "False friend."
+      },
+      {
+        "wrong": "the pollution of the climate",
+        "right": "climate change / global warming",
+        "why": "Usual collocations."
+      }
+    ]
+  },
+  {
+    "id": "b2-g-likelihood",
+    "unitId": "b2-u11",
+    "level": "B2",
+    "category": "grammar",
+    "skill": "grammar",
+    "version": 1,
+    "title": "Likely, bound to, may well",
+    "minutes": 14,
+    "objective": "Talk about future probability precisely.",
+    "sections": [
+      {
+        "heading": "Degrees of probability",
+        "en": "bound to (certain) · will definitely · likely to / will probably · may well (quite possible) · might / could (possible) · unlikely to · definitely won't.",
+        "examples": [
+          "Prices are bound to rise next year.",
+          "She's likely to get the job.",
+          "It may well rain later.",
+          "They're unlikely to finish on time."
+        ]
+      },
+      {
+        "heading": "Word order",
+        "en": "probably / definitely go after will and before won't: He'll probably come. He probably won't come. Likely is an adjective: be likely to + verb; It is likely that + clause.",
+        "fr": "« Il est probable que » = It's likely that…"
+      }
+    ],
+    "vocab": [
+      {
+        "id": "b2lk-v1",
+        "word": "bound to",
+        "ipa": "/baʊnd tə/",
+        "pos": "phrase",
+        "definition": "certain to happen",
+        "fr": "voué à, sûr de",
+        "example": "It's bound to be crowded.",
+        "context": "Probability"
+      },
+      {
+        "id": "b2lk-v2",
+        "word": "unlikely",
+        "ipa": "/ʌnˈlaɪkli/",
+        "pos": "adjective",
+        "definition": "not probable",
+        "fr": "peu probable",
+        "example": "It's unlikely to snow.",
+        "context": "Probability"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2lk-p1",
+        "type": "mcq",
+        "prompt": "Almost certain: Prices are ___ rise.",
+        "options": [
+          "bound to",
+          "unlikely to",
+          "might"
+        ],
+        "answer": 0,
+        "explanation": "bound to = certain."
+      },
+      {
+        "id": "b2lk-p2",
+        "type": "mcq",
+        "prompt": "Correct order:",
+        "options": [
+          "He probably won't come.",
+          "He won't probably come.",
+          "He won't come probably."
+        ],
+        "answer": 0,
+        "explanation": "probably before won't."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "b2lk-q1",
+        "type": "mcq",
+        "prompt": "She's ___ to win: she's the best player.",
+        "options": [
+          "likely",
+          "unlikely",
+          "bound",
+          "maybe"
+        ],
+        "answer": 0,
+        "explanation": "likely to = probably will."
+      },
+      {
+        "id": "b2lk-q2",
+        "type": "gap",
+        "prompt": "It ___ well rain this afternoon. (quite possible)",
+        "accepted": [
+          "may",
+          "might"
+        ],
+        "explanation": "may/might well = quite possible."
+      },
+      {
+        "id": "b2lk-q3",
+        "type": "truefalse",
+        "prompt": "\"It's likely that the meeting will be cancelled\" is correct.",
+        "answer": true,
+        "explanation": "It's likely that + clause."
+      },
+      {
+        "id": "b2lk-q4",
+        "type": "mcq",
+        "prompt": "They're ___ to finish on time — too much work left.",
+        "options": [
+          "bound",
+          "likely",
+          "unlikely",
+          "sure"
+        ],
+        "answer": 2,
+        "explanation": "Not probable → unlikely."
+      },
+      {
+        "id": "b2lk-q5",
+        "type": "mcq",
+        "prompt": "Which is strongest?",
+        "options": [
+          "might",
+          "may well",
+          "bound to",
+          "could"
+        ],
+        "answer": 2,
+        "explanation": "bound to = near certain."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "He will probably not to come.",
+        "right": "He probably won't come.",
+        "why": "No 'to'; probably before won't."
+      },
+      {
+        "wrong": "It's probable to rain.",
+        "right": "It's likely to rain.",
+        "why": "probable doesn't take to + verb."
+      }
+    ]
+  },
+  {
+    "id": "b2-v-technology",
+    "unitId": "b2-u11",
+    "level": "B2",
+    "category": "vocabulary",
+    "skill": "vocabulary",
+    "version": 1,
+    "title": "Technology and society",
+    "minutes": 14,
+    "objective": "Discuss AI, automation, privacy and cybersecurity.",
+    "sections": [
+      {
+        "heading": "Key words",
+        "en": "artificial intelligence · automation · algorithm · data privacy · cybersecurity · a data breach · surveillance · digital divide · to hack.",
+        "examples": [
+          "Automation could replace repetitive jobs.",
+          "The bank suffered a data breach last year."
+        ]
+      },
+      {
+        "heading": "Discussing impacts",
+        "en": "On the one hand…, on the other hand… · raise concerns about · pose a risk to · bridge the digital divide.",
+        "fr": "Sujet très fréquent en IELTS Writing Task 2.",
+        "examples": [
+          "AI raises concerns about job losses.",
+          "Cheap smartphones can help bridge the digital divide."
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "b2te2-v1",
+        "word": "breach",
+        "ipa": "/briːtʃ/",
+        "pos": "noun",
+        "definition": "a break in security where data is stolen",
+        "fr": "faille, fuite (de données)",
+        "example": "A data breach exposed 1 million users.",
+        "context": "Cybersecurity"
+      },
+      {
+        "id": "b2te2-v2",
+        "word": "digital divide",
+        "ipa": "/ˈdɪdʒɪtl dɪˈvaɪd/",
+        "pos": "noun",
+        "definition": "the gap between people with and without internet access",
+        "fr": "fracture numérique",
+        "example": "Rural areas suffer from the digital divide.",
+        "context": "Society"
+      },
+      {
+        "id": "b2te2-v3",
+        "word": "algorithm",
+        "ipa": "/ˈælɡərɪðəm/",
+        "pos": "noun",
+        "definition": "a set of rules a computer follows",
+        "fr": "algorithme",
+        "example": "The algorithm recommends videos.",
+        "context": "Technology"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2te2-p1",
+        "type": "mcq",
+        "prompt": "Stolen data after a security failure:",
+        "options": [
+          "data breach",
+          "data mining",
+          "data entry"
+        ],
+        "answer": 0,
+        "explanation": "A data breach is when stolen or leaked data escapes a system."
+      },
+      {
+        "id": "b2te2-p2",
+        "type": "mcq",
+        "prompt": "The gap in internet access:",
+        "options": [
+          "digital divide",
+          "digital nomad",
+          "digital twin"
+        ],
+        "answer": 0,
+        "explanation": "digital divide."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "b2te2-q1",
+        "type": "mcq",
+        "prompt": "Machines doing jobs humans used to do:",
+        "options": [
+          "automation",
+          "surveillance",
+          "breach",
+          "privacy"
+        ],
+        "answer": 0,
+        "explanation": "Automation = machines doing work people used to do."
+      },
+      {
+        "id": "b2te2-q2",
+        "type": "gap",
+        "prompt": "AI raises ___ about privacy. (worries)",
+        "accepted": [
+          "concerns"
+        ],
+        "explanation": "raise concerns about."
+      },
+      {
+        "id": "b2te2-q3",
+        "type": "truefalse",
+        "prompt": "Cybersecurity protects systems from attacks.",
+        "answer": true,
+        "explanation": "cybersecurity."
+      },
+      {
+        "id": "b2te2-q4",
+        "type": "mcq",
+        "prompt": "To close the gap = ___ the digital divide",
+        "options": [
+          "bridge",
+          "cross",
+          "build",
+          "open"
+        ],
+        "answer": 0,
+        "explanation": "bridge the divide."
+      },
+      {
+        "id": "b2te2-q5",
+        "type": "mcq",
+        "prompt": "The set of rules that decides what you see online:",
+        "options": [
+          "algorithm",
+          "hardware",
+          "browser",
+          "cookie"
+        ],
+        "answer": 0,
+        "explanation": "An algorithm is the set of rules a computer follows."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "rise concerns",
+        "right": "raise concerns",
+        "why": "raise (transitive)."
+      },
+      {
+        "wrong": "the numeric fracture",
+        "right": "the digital divide",
+        "why": "False friend."
+      }
+    ]
+  },
+  {
+    "id": "b2-e-formal-email",
+    "unitId": "b2-u12",
+    "level": "B2",
+    "category": "everyday",
+    "skill": "vocabulary",
+    "version": 1,
+    "title": "Formal emails and complaints",
+    "minutes": 14,
+    "objective": "Write clear formal emails: requests, complaints and follow-ups.",
+    "sections": [
+      {
+        "heading": "Structure",
+        "en": "Dear Mr/Ms + surname (or Dear Sir or Madam) · I am writing to… · Body: facts, then request · I look forward to hearing from you. · Yours sincerely (name known) / Yours faithfully (name unknown) · Kind regards (neutral).",
+        "fr": "Yours faithfully si vous ne connaissez pas le nom ; Yours sincerely si vous le connaissez (anglais britannique).",
+        "examples": [
+          "I am writing to enquire about the admission requirements.",
+          "I would be grateful if you could confirm receipt of my documents."
+        ]
+      },
+      {
+        "heading": "Complaints",
+        "en": "I am writing to complain about… · Unfortunately, … · Despite several reminders, … · I would therefore like to request a refund / a replacement. · Please let me know how you intend to resolve this.",
+        "examples": [
+          "Unfortunately, the laptop I ordered arrived damaged.",
+          "I would therefore like to request a full refund."
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "b2fe-v1",
+        "word": "enquire",
+        "ipa": "/ɪnˈkwaɪə/",
+        "pos": "verb",
+        "definition": "to ask for information (formal)",
+        "fr": "se renseigner",
+        "example": "I am writing to enquire about…",
+        "context": "Emails"
+      },
+      {
+        "id": "b2fe-v2",
+        "word": "confirm receipt",
+        "ipa": "/kənˈfɜːm rɪˈsiːt/",
+        "pos": "phrase",
+        "definition": "to say you have received something",
+        "fr": "accuser réception",
+        "example": "Please confirm receipt of this email.",
+        "context": "Emails"
+      },
+      {
+        "id": "b2fe-v3",
+        "word": "resolve",
+        "ipa": "/rɪˈzɒlv/",
+        "pos": "verb",
+        "definition": "to solve or settle a problem",
+        "fr": "résoudre",
+        "example": "How will you resolve this issue?",
+        "context": "Complaints"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2fe-p1",
+        "type": "mcq",
+        "prompt": "Ending when you don't know the person's name:",
+        "options": [
+          "Yours faithfully",
+          "Yours sincerely",
+          "Cheers"
+        ],
+        "answer": 0,
+        "explanation": "Name unknown → Yours faithfully."
+      },
+      {
+        "id": "b2fe-p2",
+        "type": "mcq",
+        "prompt": "Formal opening sentence:",
+        "options": [
+          "I am writing to enquire about…",
+          "Hey, quick question…",
+          "Wassup"
+        ],
+        "answer": 0,
+        "explanation": "Standard formal opener."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "b2fe-q1",
+        "type": "mcq",
+        "prompt": "Polite formal request:",
+        "options": [
+          "Send me the documents.",
+          "I would be grateful if you could send the documents.",
+          "Documents please now.",
+          "Give docs."
+        ],
+        "answer": 1,
+        "explanation": "I would be grateful if you could…"
+      },
+      {
+        "id": "b2fe-q2",
+        "type": "gap",
+        "prompt": "I look forward to ___ from you.",
+        "accepted": [
+          "hearing"
+        ],
+        "explanation": "look forward to + -ing."
+      },
+      {
+        "id": "b2fe-q3",
+        "type": "truefalse",
+        "prompt": "\"Yours sincerely\" is used when you know the person's name.",
+        "answer": true,
+        "explanation": "Name known → Yours sincerely (UK)."
+      },
+      {
+        "id": "b2fe-q4",
+        "type": "mcq",
+        "prompt": "Starting a complaint:",
+        "options": [
+          "I am writing to complain about…",
+          "I love your company…",
+          "Just saying hi…",
+          "Thanks a lot!"
+        ],
+        "answer": 0,
+        "explanation": "Clear complaint opener."
+      },
+      {
+        "id": "b2fe-q5",
+        "type": "mcq",
+        "prompt": "\"Please confirm ___ of my application.\"",
+        "options": [
+          "receipt",
+          "recipe",
+          "reception",
+          "receive"
+        ],
+        "answer": 0,
+        "explanation": "confirm receipt."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "I look forward to hear from you.",
+        "right": "I look forward to hearing from you.",
+        "why": "to is a preposition here → -ing."
+      },
+      {
+        "wrong": "Dear Sir, … Yours sincerely",
+        "right": "Dear Sir, … Yours faithfully",
+        "why": "Unknown name → faithfully."
+      }
+    ]
+  },
+  {
+    "id": "b2-v-idioms",
+    "unitId": "b2-u12",
+    "level": "B2",
+    "category": "vocabulary",
+    "skill": "vocabulary",
+    "version": 1,
+    "title": "Everyday idioms",
+    "minutes": 12,
+    "objective": "Understand and use common idioms in conversation.",
+    "sections": [
+      {
+        "heading": "Useful idioms",
+        "en": "a piece of cake (very easy) · under the weather (a bit ill) · break the ice (start a conversation) · hit the books (study hard) · on the fence (undecided) · cost an arm and a leg (very expensive) · once in a blue moon (very rarely) · get the hang of (learn how to do).",
+        "fr": "Idéal pour l'IELTS Speaking, mais évitez-les dans les essais formels.",
+        "examples": [
+          "The test was a piece of cake.",
+          "I'm still on the fence about the offer.",
+          "You'll soon get the hang of it."
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "id": "b2id-v1",
+        "word": "under the weather",
+        "ipa": "/ˈʌndə ðə ˈweðə/",
+        "pos": "idiom",
+        "definition": "slightly ill",
+        "fr": "patraque",
+        "example": "I'm feeling under the weather.",
+        "context": "Health"
+      },
+      {
+        "id": "b2id-v2",
+        "word": "get the hang of",
+        "ipa": "/ɡet ðə hæŋ əv/",
+        "pos": "idiom",
+        "definition": "to learn how to do something",
+        "fr": "prendre le coup de main",
+        "example": "I'm getting the hang of it.",
+        "context": "Learning"
+      }
+    ],
+    "practice": [
+      {
+        "id": "b2id-p1",
+        "type": "mcq",
+        "prompt": "Very easy = a piece of ___",
+        "options": [
+          "pie",
+          "cake",
+          "bread"
+        ],
+        "answer": 1,
+        "explanation": "a piece of cake."
+      },
+      {
+        "id": "b2id-p2",
+        "type": "mcq",
+        "prompt": "Undecided = on the ___",
+        "options": [
+          "fence",
+          "wall",
+          "edge"
+        ],
+        "answer": 0,
+        "explanation": "on the fence."
+      }
+    ],
+    "quiz": [
+      {
+        "id": "b2id-q1",
+        "type": "mcq",
+        "prompt": "\"It cost an arm and a leg\" means it was…",
+        "options": [
+          "cheap",
+          "very expensive",
+          "dangerous",
+          "free"
+        ],
+        "answer": 1,
+        "explanation": "Very expensive."
+      },
+      {
+        "id": "b2id-q2",
+        "type": "gap",
+        "prompt": "We played a game to break the ___.",
+        "accepted": [
+          "ice"
+        ],
+        "explanation": "break the ice = start a conversation."
+      },
+      {
+        "id": "b2id-q3",
+        "type": "truefalse",
+        "prompt": "\"Once in a blue moon\" means very often.",
+        "answer": false,
+        "explanation": "It means very rarely."
+      },
+      {
+        "id": "b2id-q4",
+        "type": "mcq",
+        "prompt": "Exams next week — time to hit the ___!",
+        "options": [
+          "books",
+          "road",
+          "bed",
+          "notes"
+        ],
+        "answer": 0,
+        "explanation": "hit the books = study hard."
+      },
+      {
+        "id": "b2id-q5",
+        "type": "mcq",
+        "prompt": "\"I'm under the weather\" means…",
+        "options": [
+          "I'm cold",
+          "I'm a bit ill",
+          "It's raining",
+          "I'm outside"
+        ],
+        "answer": 1,
+        "explanation": "Slightly ill."
+      }
+    ],
+    "rememberErrors": [
+      {
+        "wrong": "It's a cake piece.",
+        "right": "It's a piece of cake.",
+        "why": "Fixed idiom."
+      },
+      {
+        "wrong": "I'm on the wall about it.",
+        "right": "I'm on the fence about it.",
+        "why": "Fixed idiom."
       }
     ]
   }

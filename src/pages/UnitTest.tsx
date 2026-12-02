@@ -31,7 +31,7 @@ export default function UnitTest() {
 
   return (
     <div className="space-y-4">
-      <PageTitle back={`/learn?level=${unit.level}`} title={`Unit ${unit.order} test`} subtitle={unit.title} />
+      <PageTitle back={`/learn?level=${unit.track ?? unit.level}`} title={`Unit ${unit.order} test`} subtitle={unit.title} />
       {!started && !res && (
         <Card className="py-8 text-center">
           <span className="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-brand-50 text-brand-600 dark:bg-brand-900/40 dark:text-brand-300" aria-hidden><ShieldCheck size={44} /></span>
@@ -54,7 +54,7 @@ export default function UnitTest() {
           </Notice>
           <Card>
             <ResultsSummary results={res.rs} onRetry={() => { setItems(unitTestItems(unit.id)); setRun((r) => r + 1); setRes(null); setStarted(true) }}>
-              <Link to={`/learn?level=${unit.level}`} className="btn-primary">Back to the path</Link>
+              <Link to={`/learn?level=${unit.track ?? unit.level}`} className="btn-primary">Back to the path</Link>
             </ResultsSummary>
           </Card>
         </>

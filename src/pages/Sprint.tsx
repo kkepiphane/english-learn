@@ -16,7 +16,7 @@ export default function Sprint() {
   const id = useParams().id!
   const info = sprintInfo(id)
   if (!info || !info.pool.length) return <Notice tone="error">Sprint not found.</Notice>
-  return <SprintRun key={id} id={id} title={info.title} seconds={info.seconds} back={info.level} />
+  return <SprintRun key={id} id={id} title={info.title} seconds={info.seconds} back={info.back ?? info.level} />
 }
 
 type Phase = 'ready' | 'run' | 'done'

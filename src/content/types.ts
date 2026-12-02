@@ -58,6 +58,8 @@ export interface Unit {
   title: string
   description: string
   lessonIds: string[]
+  /** Specialty track (e.g. 'bigdata'): kept out of the level paths, shown only when the learner turns it on. */
+  track?: string
 }
 
 export interface ReadingText {
@@ -114,4 +116,25 @@ export interface BasicSheet {
   points: { rule: string; example: string }[]
   trap: { wrong: string; right: string }
   items: Exercise[]
+}
+
+/** A spoken role-play: the app says a line, the learner answers aloud (or types), then the next line. */
+export interface Conversation {
+  id: string
+  level: Level
+  /** Optional specialty track (e.g. 'bigdata'): only shown when the learner enabled it. */
+  track?: string
+  title: string
+  /** Who you are talking to and why, in one line. */
+  scenario: string
+  turns: {
+    /** What the other person says. */
+    app: string
+    /** What the learner should do, shown as a hint. */
+    task: string
+    /** A good example answer. */
+    model: string
+    /** Words or ideas the answer should contain; "a|b" means either a or b. */
+    keywords: string[]
+  }[]
 }

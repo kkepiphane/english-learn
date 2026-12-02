@@ -8,7 +8,7 @@ import { ttsAvailable } from '../lib/tts'
 import { useProfile, useRememberedLevel } from '../hooks/hooks'
 import { learningLevel } from '../lib/recommend'
 import { LEVELS, type Level } from '../content/types'
-import { BookOpenText, Cards, CaretRight, Check, Headphones, Microphone, PencilSimpleLine } from '@phosphor-icons/react'
+import { BookOpenText, Cards, CaretRight, ChatsCircle, Check, Headphones, Microphone, PencilSimpleLine } from '@phosphor-icons/react'
 
 export default function Practice() {
   const due = useLiveQuery(() => db.cards.where('due').belowOrEqual(Date.now()).count(), [], 0)
@@ -24,6 +24,11 @@ export default function Practice() {
   return (
     <div className="space-y-6">
       <PageTitle title="Practice" />
+      <Link to="/talk" className="flex items-center gap-4 rounded-[1.5rem] bg-flame-500 p-5 text-white shadow-[0_6px_0_0_theme(colors.flame.700)] transition active:translate-y-[3px] active:shadow-[0_3px_0_0_theme(colors.flame.700)]">
+        <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-white/20" aria-hidden><ChatsCircle size={32} /></span>
+        <span className="flex-1"><span className="block font-display text-xl font-extrabold">Talk</span><span className="text-sm text-flame-50">Speak in real conversations · interviews, IELTS…</span></span>
+        <CaretRight size={22} weight="bold" aria-hidden />
+      </Link>
       <div className="grid gap-3 sm:grid-cols-2">
         <Link to="/practice/flashcards" className="card flex items-center gap-3 p-4 transition hover:border-brand-300">
           <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-brand-50 text-brand-700 dark:bg-brand-900/50 dark:text-brand-200" aria-hidden><Cards size={24} weight="fill" /></span>

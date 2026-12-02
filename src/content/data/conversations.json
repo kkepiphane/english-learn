@@ -1,0 +1,428 @@
+[
+  {
+    "id": "t-a1-meet",
+    "level": "A1",
+    "title": "Meeting a classmate",
+    "scenario": "Sena meets you on the first day of English class.",
+    "turns": [
+      {
+        "app": "Hi! I'm Sena. What's your name?",
+        "task": "Say your name.",
+        "model": "Hi Sena, my name is Kofi.",
+        "keywords": [
+          "name|i'm|i am"
+        ]
+      },
+      {
+        "app": "Nice to meet you! Where are you from?",
+        "task": "Say where you are from.",
+        "model": "I'm from Lomé, in Togo.",
+        "keywords": [
+          "from"
+        ]
+      },
+      {
+        "app": "Cool! How old are you?",
+        "task": "Say your age.",
+        "model": "I'm twenty-three years old.",
+        "keywords": [
+          "years|i'm|i am"
+        ]
+      },
+      {
+        "app": "What do you do?",
+        "task": "Say your job or studies.",
+        "model": "I'm a student. I study economics.",
+        "keywords": [
+          "student|work|job|study|i'm a|i am a"
+        ]
+      },
+      {
+        "app": "Great. See you in class!",
+        "task": "Say goodbye.",
+        "model": "See you later, Sena!",
+        "keywords": [
+          "see you|bye|goodbye"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t-a2-cafe",
+    "level": "A2",
+    "title": "At a café",
+    "scenario": "You order a drink and something to eat.",
+    "turns": [
+      {
+        "app": "Good morning! What can I get you?",
+        "task": "Order a drink politely.",
+        "model": "Can I have a coffee with milk, please?",
+        "keywords": [
+          "can i have|i'd like|i would like",
+          "please"
+        ]
+      },
+      {
+        "app": "Of course. Small or large?",
+        "task": "Choose a size.",
+        "model": "A large one, please.",
+        "keywords": [
+          "small|large|medium"
+        ]
+      },
+      {
+        "app": "Anything to eat?",
+        "task": "Order something to eat.",
+        "model": "Yes, a cheese sandwich, please.",
+        "keywords": [
+          "sandwich|cake|croissant|salad|bread|chicken"
+        ]
+      },
+      {
+        "app": "That's five pounds fifty.",
+        "task": "Ask if you can pay by card.",
+        "model": "Can I pay by card?",
+        "keywords": [
+          "card|cash|pay"
+        ]
+      },
+      {
+        "app": "Yes, no problem. Here's your receipt.",
+        "task": "Thank the waiter.",
+        "model": "Thank you very much!",
+        "keywords": [
+          "thank"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t-a2-directions",
+    "level": "A2",
+    "title": "Asking for directions",
+    "scenario": "You are lost in town and need the bus station.",
+    "turns": [
+      {
+        "app": "Hello, can I help you?",
+        "task": "Ask where the bus station is.",
+        "model": "Excuse me, where is the bus station, please?",
+        "keywords": [
+          "where",
+          "station"
+        ]
+      },
+      {
+        "app": "Go straight on and turn left at the bank.",
+        "task": "Repeat the directions to check.",
+        "model": "So, straight on and left at the bank?",
+        "keywords": [
+          "straight|left|bank"
+        ]
+      },
+      {
+        "app": "That's right. It's next to the market.",
+        "task": "Ask if it's far.",
+        "model": "Is it far from here?",
+        "keywords": [
+          "far|long|minutes"
+        ]
+      },
+      {
+        "app": "No, about ten minutes on foot.",
+        "task": "Thank the person.",
+        "model": "Thank you so much for your help!",
+        "keywords": [
+          "thank"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t-b1-interview",
+    "level": "B1",
+    "title": "Job interview: the basics",
+    "scenario": "A manager interviews you for an assistant job.",
+    "turns": [
+      {
+        "app": "Thanks for coming. Can you tell me a little about yourself?",
+        "task": "Present yourself in 2 or 3 sentences.",
+        "model": "Sure. I'm 25, I studied management, and I've worked as a sales assistant for two years.",
+        "keywords": [
+          "studied|worked|work|experience|years"
+        ]
+      },
+      {
+        "app": "Why do you want this job?",
+        "task": "Give one or two reasons.",
+        "model": "I'd like to develop my skills and I really like your company's projects.",
+        "keywords": [
+          "because|like|want|develop|interested"
+        ]
+      },
+      {
+        "app": "What are your main strengths?",
+        "task": "Describe a strength with an example.",
+        "model": "I'm very organised. For example, I planned all the team's schedules last year.",
+        "keywords": [
+          "i'm|i am|example|strength|organised|reliable"
+        ]
+      },
+      {
+        "app": "Do you have any questions for us?",
+        "task": "Ask a polite question.",
+        "model": "Yes, could you tell me more about the training you offer?",
+        "keywords": [
+          "could|can|would|what|how"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t-b1-doctor",
+    "level": "B1",
+    "title": "At the doctor's",
+    "scenario": "You explain your symptoms to a doctor.",
+    "turns": [
+      {
+        "app": "Hello, what seems to be the problem?",
+        "task": "Describe how you feel.",
+        "model": "I've had a headache and a fever since Monday.",
+        "keywords": [
+          "headache|fever|cough|pain|hurts|sore"
+        ]
+      },
+      {
+        "app": "I see. How long have you felt like this?",
+        "task": "Say how long.",
+        "model": "For three days now.",
+        "keywords": [
+          "for|since|days|week"
+        ]
+      },
+      {
+        "app": "Are you taking any medicine?",
+        "task": "Answer yes or no and give details.",
+        "model": "Just some paracetamol, twice a day.",
+        "keywords": [
+          "no|yes|paracetamol|medicine|nothing|tablets"
+        ]
+      },
+      {
+        "app": "You should rest and drink a lot of water. Any questions?",
+        "task": "Ask when you should come back.",
+        "model": "When should I come back if I don't feel better?",
+        "keywords": [
+          "when|should|come back"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t-b2-admission",
+    "level": "B2",
+    "title": "University admission interview",
+    "scenario": "An admissions tutor interviews you for a master's abroad.",
+    "turns": [
+      {
+        "app": "Why have you chosen this programme?",
+        "task": "Give two clear reasons.",
+        "model": "I've chosen it because it combines theory and practice, and its graduates work in international companies.",
+        "keywords": [
+          "because|since|as",
+          "programme|course|university|career|practice|graduates|teaching|skills"
+        ]
+      },
+      {
+        "app": "What experience do you have in this field?",
+        "task": "Describe relevant experience.",
+        "model": "During my bachelor's, I completed an internship where I analysed customer data for a bank.",
+        "keywords": [
+          "internship|worked|project|experience|completed"
+        ]
+      },
+      {
+        "app": "How will you cope with living in a new country?",
+        "task": "Show that you are prepared.",
+        "model": "I've already lived away from home, and I'm used to adapting. I'll also join student associations to meet people.",
+        "keywords": [
+          "used to|adapt|already|join|prepared"
+        ]
+      },
+      {
+        "app": "Where do you see yourself in five years?",
+        "task": "Describe your career goal.",
+        "model": "In five years, I hope to be working as a data analyst in an international organisation.",
+        "keywords": [
+          "hope|would like|plan|will|working"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t-b2-ielts1",
+    "level": "B2",
+    "title": "IELTS Speaking Part 1",
+    "scenario": "An IELTS examiner asks you short questions about yourself.",
+    "turns": [
+      {
+        "app": "Let's talk about your hometown. Where are you from?",
+        "task": "Answer and add a detail.",
+        "model": "I'm from Kpalimé, a green town in the west of Togo, famous for its mountains.",
+        "keywords": [
+          "from"
+        ]
+      },
+      {
+        "app": "What do you like most about it?",
+        "task": "Give a reason and an example.",
+        "model": "What I like most is the nature. At weekends, people go hiking to the waterfalls.",
+        "keywords": [
+          "like|love|enjoy",
+          "because|example|people"
+        ]
+      },
+      {
+        "app": "Do you prefer studying in the morning or in the evening?",
+        "task": "Choose and explain why.",
+        "model": "I prefer the morning, because my mind is fresher and it's quieter at home.",
+        "keywords": [
+          "prefer|rather",
+          "because|since"
+        ]
+      },
+      {
+        "app": "Has technology changed the way you study?",
+        "task": "Compare past and present.",
+        "model": "Definitely. I used to rely on books, but now I use apps and online courses every day.",
+        "keywords": [
+          "used to|before|now|nowadays"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t-c1-ielts3",
+    "level": "C1",
+    "title": "IELTS Speaking Part 3: a discussion",
+    "scenario": "The examiner asks you abstract questions about education.",
+    "turns": [
+      {
+        "app": "Do you think university education should be free?",
+        "task": "Give a nuanced opinion.",
+        "model": "To some extent, yes. Free tuition widens access, although governments would need to fund it sustainably.",
+        "keywords": [
+          "to some extent|although|however|on the other hand|depends"
+        ]
+      },
+      {
+        "app": "What role will technology play in education in the future?",
+        "task": "Speculate with hedging language.",
+        "model": "It's likely that AI tutors will personalise learning, but teachers will probably remain essential for motivation.",
+        "keywords": [
+          "likely|probably|might|may|could"
+        ]
+      },
+      {
+        "app": "Some people say exams don't measure real ability. What's your view?",
+        "task": "Agree or disagree and justify.",
+        "model": "I partly agree. Exams measure performance on a given day, whereas projects show how people apply their skills over time.",
+        "keywords": [
+          "agree|disagree",
+          "whereas|while|but|because"
+        ]
+      },
+      {
+        "app": "Is it better to learn alone or in groups?",
+        "task": "Compare both and conclude.",
+        "model": "Both have merits: alone you control your pace, but groups expose you to other perspectives. On balance, I'd combine them.",
+        "keywords": [
+          "on balance|both|whereas|however|combine"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t-bd-standup",
+    "level": "B2",
+    "track": "bigdata",
+    "title": "Data team stand-up meeting",
+    "scenario": "Your data team's daily stand-up: say what you did, what you'll do and any blockers.",
+    "turns": [
+      {
+        "app": "Morning everyone. Let's start. What did you work on yesterday?",
+        "task": "Say what you did yesterday.",
+        "model": "Yesterday I cleaned the sales dataset and removed the duplicate records.",
+        "keywords": [
+          "yesterday|cleaned|worked|finished|built",
+          "data|dataset|model|pipeline|query"
+        ]
+      },
+      {
+        "app": "Nice. What are you working on today?",
+        "task": "Say your plan for today.",
+        "model": "Today I'm going to build a dashboard to visualise the monthly trends.",
+        "keywords": [
+          "today|going to|will|plan",
+          "dashboard|model|pipeline|analysis|report"
+        ]
+      },
+      {
+        "app": "Any blockers?",
+        "task": "Describe a problem or say there are none.",
+        "model": "Yes, I don't have access to the production database yet. Could someone help me with permissions?",
+        "keywords": [
+          "blocker|access|problem|issue|no blockers|none|help"
+        ]
+      },
+      {
+        "app": "Sure, I'll sort out your access after the meeting. Anything else?",
+        "task": "Close the update politely.",
+        "model": "No, that's all from me. Thanks!",
+        "keywords": [
+          "that's all|thanks|thank|nothing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "t-bd-results",
+    "level": "C1",
+    "track": "bigdata",
+    "title": "Presenting model results",
+    "scenario": "You present a machine-learning model to your manager.",
+    "turns": [
+      {
+        "app": "So, how well does the model perform?",
+        "task": "Give the main metric.",
+        "model": "The model reaches an accuracy of 92% on the test set, which is 7 points better than the baseline.",
+        "keywords": [
+          "accuracy|precision|recall|f1|error|percent|%"
+        ]
+      },
+      {
+        "app": "Impressive. Can we trust these results?",
+        "task": "Explain how you validated them.",
+        "model": "We used cross-validation and a separate test set, so the results should generalise reasonably well.",
+        "keywords": [
+          "cross-validation|test set|validation|validated|split"
+        ]
+      },
+      {
+        "app": "Are there any limitations?",
+        "task": "Mention a limitation with hedging.",
+        "model": "One limitation is that the training data may under-represent rural customers, so performance there might be lower.",
+        "keywords": [
+          "limitation|bias|may|might|however|data"
+        ]
+      },
+      {
+        "app": "What do you recommend as next steps?",
+        "task": "Recommend actions.",
+        "model": "I'd recommend a pilot with one region, monitoring the predictions, and retraining the model every quarter.",
+        "keywords": [
+          "recommend|suggest|next|pilot|monitor|retrain"
+        ]
+      }
+    ]
+  }
+]
